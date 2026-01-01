@@ -1,0 +1,143 @@
+﻿@model IEnumerable<QLKS.Models.DATPHONG>
+@{
+    ViewBag.Title = "Quản lý Đặt phòng";
+    Layout = "~/Views/Shared/_LayoutPageAdmin.cshtml";
+}
+
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <h2 class="m-0 fw-bold text-secondary">Danh sách Đặt phòng</h2>
+    <a href="@Url.Action("QuanLyDatPhong", "Admin")" class="btn btn-primary shadow-sm">
+        <i class="fas fa-sync-alt me-1"></i> Tải lại dữ liệu
+    </a>
+</div>
+
+@if (TempData["ThongBao"] != null)
+{
+    <div class="alert alert-success alert-dismissible fade show" role="alert">
+        <i class="fas fa-check-circle me-2"></i> @TempData["ThongBao"]
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+}
+
+<div class="card shadow mb-4">
+    <div class="card-body p-0">
+        <div class="table-responsive">
+            <table class="table table-hover table-striped align-middle mb-0">
+                <thead class="bg-dark text-white">
+                    <tr>
+                        <th>Mã ĐP</th>
+                        <th>Mã HĐ</th>
+                        <th>Khách hàng</th>
+                        <th>Phòng</th>
+                        <th>Thời gian lưu trú</th>
+                        <th>Phương thức thanh toán / Cọc</th>
+                        <th class="text-center" style="min-width: 180px;">Thao tác</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var item in Model)
+                    {
+                        string maHD = "---";
+                        if (item.CTHDs != null)
+                        {
+                            var cthd = item.CTHDs.FirstOrDefault();
+                            if (cthd != null)
+                            {
+                                maHD = cthd.MaHD;
+                            }
+                        }
+
+
+                        bool daHoanTat = (item.PhuongThucThanhToan ?? "").Contains("Hoàn tất");
+
+                        <tr>
+                            <td class="fw-bold text-primary">@item.MaDP</td>
+
+                            <td class="text-center">
+                                @if (maHD != "---")
+                                {
+                                    <a href="@Url.Action("QuanLyHoaDon", "Admin")" class="badge bg-secondary text-decoration-none" title="Xem hóa đơn">
+                                         @maHD
+                                    </a>
+                                }
+                                else
+                                {
+                                    <span class="text-muted small">-</span>
+                                }
+                            </td>
+
+                            <td>
+                                <div class="fw-bold text-dark">@item.HoTen</div>
+                                <div class="text-muted small"><i class="fas fa-phone-alt me-1"></i>@item.SDT</div>
+                            </td>
+
+                            <td>
+                                <span class="badge bg-info text-dark fs-6">
+                                    @item.MaPhong
+                                </span>
+                            </td>
+
+                            <td>
+                                <div class="small">
+                                    <i class="far fa-calendar-alt text-muted me-1"></i>
+                                    @item.NgayNhan.Value.ToString("dd/MM")
+                                    <i class="fas fa-arrow-right text-muted mx-1" style="font-size: 0.8rem"></i>
+                                    @item.NgayTra.Value.ToString("dd/MM")
+                                </div>
+                            </td>
+
+                            <td>
+                                <div class="text-success fw-bold">@string.Format("{0:N0}", item.DatCoc)</div>
+
+                                @{
+                                    string pttt = (item.PhuongThucThanhToan ?? "").ToLower();
+                                }
+
+                                @if (pttt.Contains("tại quầy") || pttt.Contains("trực tiếp") || pttt.Contains("tiền mặt"))
+                                {
+                                    <span class="badge bg-warning text-dark border border-dark mt-1">
+                                         Thu tại quầy
+                                    </span>
+                                }
+                                else if (pttt.Contains("thẻ") || pttt.Contains("online") || pttt.Contains("chuyển khoản") || pttt.Contains("banking"))
+                                {
+                                    <span class="badge bg-primary mt-1">
+                                         Online/Thẻ
+                                    </span>
+                                }
+                                else
+                                {
+                                    <span class="badge bg-light text-muted border mt-1">@item.PhuongThucThanhToan</span>
+                                }
+                            </td>
+
+                            <td class="text-center">
+                                @if (daHoanTat)
+                                {
+                                    <span class="badge bg-secondary p-2">
+                                         Đã trả phòng
+                                    </span>
+                                }
+                                else
+                                {
+                                    <div class="btn-group" role="group">
+                                        <a href="@Url.Action("QuanLyPhuThu", "Admin", new { id = item.MaDP })"
+                                           class="btn btn-outline-danger btn-sm"
+                                           title="Thêm phụ thu">
+                                            <i class="fas fa-plus-circle"></i> Phụ thu
+                                        </a>
+
+                                        <a href="@Url.Action("CheckOut", "Admin", new { id = item.MaDP })"
+                                           class="btn btn-warning btn-sm fw-bold text-dark">
+                                             Trả phòng
+                                        </a>
+                                    </div>
+                                }
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>

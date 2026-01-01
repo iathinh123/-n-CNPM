@@ -1,0 +1,64 @@
+﻿@model IEnumerable<QLKS.Models.NGUOIDUNG>
+@{
+    ViewBag.Title = "Quản lý Nhân sự";
+    Layout = "~/Views/Shared/_LayoutPageAdmin.cshtml";
+}
+
+<div class="container-fluid">
+    <h2 class="mt-4 mb-4 fw-bold text-secondary">Danh sách Nhân sự</h2>
+
+    @if (TempData["LoiXoa"] != null)
+    {
+        <div class="alert alert-danger animate__animated animate__shakeX">@TempData["LoiXoa"]</div>
+    }
+
+    <a href="@Url.Action("ThemNguoiDung", "Admin")" class="btn btn-primary mb-3 shadow-sm">
+        <i class="fas fa-user-plus me-2"></i> Thêm Nhân sự Mới
+    </a>
+
+    <div class="card shadow mb-4">
+        <div class="card-body">
+            <div class="table-responsive">
+                <table class="table table-bordered table-hover" width="100%" cellspacing="0">
+                    <thead class="table-dark">
+                        <tr>
+                            <th>Mã TK</th>
+                            <th>Tên Đăng Nhập</th>
+                            <th>Họ Tên</th>
+                            <th>Chức vụ</th>
+                            <th>SĐT</th>
+                            <th class="text-center" style="width: 150px;">Hành động</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var item in Model)
+                        {
+                            <tr>
+                                <td>@item.MaTK</td>
+                                <td>@item.TenTK</td>
+                                <td>@item.HoTen</td>
+                                <td>
+                                    @if (item.MaCV == "CV001")
+                                    {<span class="badge bg-danger">ADMIN</span> }
+                                    else if (item.MaCV == "CV002")
+                                    { <span class="badge bg-primary">Lễ tân</span> }
+                                    else if (item.MaCV == "CV003")
+                                    { <span class="badge bg-success">Kế toán</span>}
+                                </td>
+                                <td>@item.SDT</td>
+                                <td class="text-center">
+                                    <a href="@Url.Action("SuaNguoiDung", "Admin", new { id = item.MaTK })" class="btn btn-warning btn-sm" title="Sửa">
+                                        <i class="fas fa-edit"></i>
+                                    </a>
+                                    <a href="@Url.Action("XoaNguoiDung", "Admin", new { id = item.MaTK })" class="btn btn-danger btn-sm" onclick="return confirm('Bạn có chắc muốn xóa nhân viên @item.HoTen không?');" title="Xóa">
+                                        <i class="fas fa-trash-alt"></i>
+                                    </a>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>

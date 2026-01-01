@@ -1,0 +1,193 @@
+﻿@{
+    ViewBag.Title = "Thanh toán thành công";
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thanh toán thành công</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: #f0f2f5;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: rgba(0, 0, 0, 0.6);
+        }
+
+        .card {
+            background: white;
+            width: 90%;
+            max-width: 400px;
+            padding: 40px 30px;
+            border-radius: 24px;
+            text-align: center;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+            position: relative;
+            animation: slideUp 0.5s ease-out;
+        }
+
+        .success-icon-container {
+            width: 80px;
+            height: 80px;
+            background-color: #0044ff;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0 auto 20px auto;
+            position: relative;
+            box-shadow: 0 10px 20px rgba(0, 68, 255, 0.3);
+        }
+
+        .success-icon-container::after {
+            content: '';
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            border: 2px solid #0044ff;
+            animation: pulse 2s infinite;
+            opacity: 0;
+        }
+
+        .success-icon-container i {
+            color: white;
+            font-size: 40px;
+            animation: scaleIn 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+        }
+
+        .deco-dot {
+            position: absolute;
+            background-color: #0044ff;
+            border-radius: 50%;
+            opacity: 0.2;
+        }
+        .dot-1 { width: 10px; height: 10px; top: -15px; left: 50%; }
+        .dot-2 { width: 6px; height: 6px; top: 10px; right: -10px; }
+        .dot-3 { width: 8px; height: 8px; bottom: 0px; left: -10px; }
+
+        h2 {
+            font-weight: 700;
+            color: #1a1a1a;
+            margin-bottom: 10px;
+            font-size: 22px;
+        }
+
+        p {
+            color: #666;
+            font-size: 14px;
+            margin-bottom: 30px;
+            line-height: 1.5;
+        }
+
+        .btn {
+            display: block;
+            width: 100%;
+            padding: 15px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            transition: transform 0.2s, box-shadow 0.2s;
+            margin-bottom: 12px;
+        }
+
+        .btn:active {
+            transform: scale(0.98);
+        }
+
+        .btn-primary {
+            background-color: #111;
+            color: white;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        .btn-primary:hover {
+            background-color: #000;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+        }
+
+        .btn-secondary {
+            background-color: #e0e0e0;
+            color: #333;
+        }
+        .btn-secondary:hover {
+            background-color: #d6d6d6;
+        }
+
+        @@keyframes slideUp {
+            from {
+                transform: translateY(50px);
+                opacity: 0;
+            }
+
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        @@keyframes scaleIn {
+            from {
+                transform: scale(0);
+            }
+
+            to {
+                transform: scale(1);
+            }
+        }
+
+        @@keyframes pulse {
+            0% {
+                transform: scale(1);
+                opacity: 0.6;
+            }
+
+            100% {
+                transform: scale(1.5);
+                opacity: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="success-icon-container">
+            <i class="fas fa-check"></i>
+            <div class="deco-dot dot-1"></div>
+            <div class="deco-dot dot-2"></div>
+            <div class="deco-dot dot-3"></div>
+        </div>
+
+        <h2>Thanh toán thành công!</h2>
+        <p>
+            Xin chào <b>@(ViewBag.HoTen ?? "Quý khách")</b>,<br>
+            Đơn đặt phòng của bạn đã được xác nhận thành công.
+        </p>
+
+        <a href="@Url.Action("BookingTicket", "Home", new { id = ViewBag.MaDP })" class="btn btn-primary">
+            Xem Phiếu Đặt Phòng
+        </a>
+
+        <a href="@Url.Action("Index", "Home")" class="btn btn-secondary">
+            Về Trang Chủ
+        </a>
+    </div>
+
+</body>
+</html>

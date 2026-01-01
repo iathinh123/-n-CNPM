@@ -1,0 +1,164 @@
+﻿@{
+    ViewBag.Title = "Trợ giúp & Hỗ trợ";
+    Layout = "~/Views/Shared/_LayoutPage.cshtml";
+}
+
+<div class="container py-5">
+    <div class="text-center mb-5">
+        <h2 class="fw-bold">Chúng tôi có thể giúp gì cho bạn?</h2>
+        <p class="text-muted">Tìm câu trả lời cho các câu hỏi thường gặp hoặc liên hệ trực tiếp với đội ngũ hỗ trợ.</p>
+    </div>
+
+    @if (TempData["Message"] != null)
+    {
+        <div class="alert alert-success text-center">
+            @TempData["Message"]
+        </div>
+    }
+
+    <div class="row mb-5 text-center">
+        <div class="col-md-4 mb-3">
+            <div class="card h-100 shadow-sm border-0 py-4">
+                <div class="card-body">
+                    <i class="fas fa-phone-alt fa-2x text-primary mb-3"></i>
+                    <h5 class="card-title">Điện thoại hỗ trợ</h5>
+                    <p class="card-text text-muted">Hỗ trợ 24/7</p>
+                    <a href="tel:+84912345678" class="text-decoration-none fw-bold text-dark">0912 345 678</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 mb-3">
+            <div class="card h-100 shadow-sm border-0 py-4">
+                <div class="card-body">
+                    <i class="fas fa-envelope fa-2x text-danger mb-3"></i>
+                    <h5 class="card-title">Gửi Email</h5>
+                    <p class="card-text text-muted">Phản hồi trong vòng 2 giờ</p>
+                    <a href="mailto:support@imperialhotel.vn" class="text-decoration-none fw-bold text-dark">support@imperialhotel.vn</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 mb-3">
+            <div class="card h-100 shadow-sm border-0 py-4">
+                <div class="card-body">
+                    <i class="fas fa-map-marker-alt fa-2x text-success mb-3"></i>
+                    <h5 class="card-title">Địa chỉ</h5>
+                    <p class="card-text text-muted">Ghé thăm chúng tôi</p>
+                    <span class="fw-bold">159 Thùy Vân, P. Thắng Tam, TP. Vũng Tàu</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-lg-6 mb-4">
+            <h4 class="mb-4 fw-bold"><i class="fas fa-question-circle me-2"></i>Câu Hỏi Thường Gặp</h4>
+
+            <div class="accordion" id="faqAccordion">
+                <div class="card mb-2 border-0 shadow-sm">
+                    <div class="card-header bg-white" id="headingOne">
+                        <h5 class="mb-0">
+                            <button class="btn btn-link text-dark text-decoration-none w-100 text-start fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                                Làm thế nào để hủy đặt phòng?
+                            </button>
+                        </h5>
+                    </div>
+                    <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#faqAccordion">
+                        <div class="card-body text-muted">
+                            Bạn có thể hủy đặt phòng bằng cách truy cập vào "Chỉnh sửa hồ sơ" > "Lịch sử đặt phòng". Việc hủy phòng là miễn phí nếu thực hiện trước 24 giờ so với giờ nhận phòng.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card mb-2 border-0 shadow-sm">
+                    <div class="card-header bg-white" id="headingTwo">
+                        <h5 class="mb-0">
+                            <button class="btn btn-link text-dark text-decoration-none w-100 text-start fw-bold collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                Thời gian nhận phòng và trả phòng là khi nào?
+                            </button>
+                        </h5>
+                    </div>
+                    <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#faqAccordion">
+                        <div class="card-body text-muted">
+                            Giờ nhận phòng tiêu chuẩn là 14:00 và giờ trả phòng là 12:00 trưa. Việc nhận phòng sớm tùy thuộc vào tình trạng phòng trống tại thời điểm đó.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card mb-2 border-0 shadow-sm">
+                    <div class="card-header bg-white" id="headingThree">
+                        <h5 class="mb-0">
+                            <button class="btn btn-link text-dark text-decoration-none w-100 text-start fw-bold collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                                Khách sạn có dịch vụ đưa đón sân bay không?
+                            </button>
+                        </h5>
+                    </div>
+                    <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#faqAccordion">
+                        <div class="card-body text-muted">
+                            Có, chúng tôi cung cấp dịch vụ đưa đón sân bay với một khoản phí nhỏ. Vui lòng liên hệ lễ tân hoặc gửi email cho chúng tôi trước 24 giờ khi bạn đến để sắp xếp.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-6">
+            <div class="card shadow border-0">
+                <div class="card-body p-4">
+                    <h4 class="mb-4 fw-bold">Gửi tin nhắn cho chúng tôi</h4>
+
+                    @using (Html.BeginForm("HelpAndSupport", "Home", FormMethod.Post))
+                    {
+                        @Html.AntiForgeryToken()
+
+                        <div class="form-group mb-3">
+                            <label class="fw-bold mb-1">Họ và tên</label>
+                            <input type="text" name="name" class="form-control" placeholder="Nhập họ tên đầy đủ" required />
+                        </div>
+
+                        <div class="form-group mb-3">
+                            <label class="fw-bold mb-1">Địa chỉ Email</label>
+                            <input type="email" name="email" class="form-control" placeholder="vidu@gmail.com" required />
+                        </div>
+
+                        <div class="form-group mb-3">
+                            <label class="fw-bold mb-1">Nội dung</label>
+                            <textarea name="message" class="form-control" rows="5" placeholder="Bạn cần hỗ trợ vấn đề gì?" required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-dark w-100 py-2 fw-bold text-uppercase">Gửi Tin Nhắn</button>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+<style>
+    .card {
+        border-radius: 15px;
+    }
+
+    .form-control {
+        border-radius: 10px;
+        padding: 10px 15px;
+        background-color: #f8f9fa;
+        border: 1px solid #eee;
+    }
+
+        .form-control:focus {
+            background-color: #fff;
+            border-color: #000;
+            box-shadow: none;
+        }
+
+    .accordion .card-header {
+        border-bottom: 0;
+    }
+
+    .accordion-button:not(.collapsed) {
+        color: #000;
+        background-color: #f8f9fa;
+    }
+</style>

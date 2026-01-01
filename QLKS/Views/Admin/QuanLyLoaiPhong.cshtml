@@ -1,0 +1,66 @@
+﻿@model IEnumerable<QLKS.Models.LOAIPHONG>
+@{
+    ViewBag.Title = "Quản lý Loại phòng";
+    Layout = "~/Views/Shared/_LayoutPageAdmin.cshtml";
+    var user = Session["nguoi"] as QLKS.Models.NGUOIDUNG;
+    bool isAdmin = user != null && user.MaCV == "CV001";
+}
+
+<div class="container-fluid">
+    <h2 class="mt-4 mb-4 fw-bold text-secondary">Danh sách Loại phòng</h2>
+
+    @if (TempData["LoiPhanQuyen"] != null)
+    {
+        <div class="alert alert-danger">@TempData["LoiPhanQuyen"]</div>
+    }
+    @if (TempData["LoiXoa"] != null)
+    {
+        <div class="alert alert-warning">@TempData["LoiXoa"]</div>
+    }
+
+    @if (isAdmin)
+    {
+        <a href="@Url.Action("ThemLoaiPhong", "Admin")" class="btn btn-primary mb-3 shadow-sm">
+            <i class="fas fa-plus me-2"></i> Thêm Loại Phòng Mới
+        </a>
+    }
+
+    <div class="card shadow mb-4">
+        <div class="card-body">
+            <table class="table table-bordered table-hover">
+                <thead class="table-dark">
+                    <tr>
+                        <th>Mã LP</th>
+                        <th>Tên Loại Phòng</th>
+                        <th>Số Người (Sức chứa)</th>
+                        @if (isAdmin)
+                        {
+                            <th>Hành động</th>
+}
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var item in Model)
+                    {
+                        <tr>
+                            <td>@item.MaLP</td>
+                            <td class="fw-bold text-primary">@item.TenLP</td>
+                            <td>@item.SoNguoi người</td>
+
+                            @if (isAdmin)
+                            {
+                                <td class="text-center">
+                                    <a href="@Url.Action("XoaLoaiPhong", "Admin", new { id = item.MaLP })"
+                                       class="btn btn-danger btn-sm"
+                                       onclick="return confirm('Bạn có chắc muốn xóa loại phòng này?');">
+                                        <i class="fas fa-trash-alt"></i> Xóa
+                                    </a>
+                                </td>
+                            }
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>

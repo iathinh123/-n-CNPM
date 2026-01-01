@@ -1,0 +1,435 @@
+﻿@using QLKS.Helpers
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@ViewBag.Title - The Imperial Hotel</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    @RenderSection("Styles", required: false)
+
+    <style>
+        body {
+            transition: margin-left 0.4s;
+            padding-left: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .top-bar {
+            background-color: #000 !important;
+            color: #fff;
+            font-size: 14px;
+        }
+
+        .navbar-brand {
+            font-family: 'Times New Roman', serif;
+            font-weight: bold;
+            font-size: 1.8rem;
+            color: #000 !important;
+        }
+
+        .nav-link {
+            color: #333 !important;
+            font-weight: 600;
+            margin: 0 10px;
+            font-size: 15px;
+        }
+
+            .nav-link:hover {
+                color: #d4a373 !important;
+            }
+
+        .btn-book-now-custom {
+            background-color: #000 !important;
+            color: #fff !important;
+            border: 1px solid #000;
+            padding: 8px 25px;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 14px;
+            text-transform: uppercase;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+        }
+
+            .btn-book-now-custom:hover {
+                background-color: #333 !important;
+                color: #fff !important;
+                transform: translateY(-2px);
+                box-shadow: 0 6px 8px rgba(0,0,0,0.2);
+            }
+
+        footer {
+            background-color: #111;
+            color: #aaa;
+            padding: 60px 0 20px;
+            text-align: center;
+        }
+
+            footer a {
+                color: #aaa;
+                text-decoration: none;
+                margin: 0 10px;
+                font-size: 0.9rem;
+            }
+
+                footer a:hover {
+                    color: #fff;
+                }
+
+        .footer-logo {
+            font-family: 'Times New Roman', serif;
+            font-size: 2rem;
+            color: #fff;
+            margin-top: 20px;
+            margin-bottom: 10px;
+            letter-spacing: 2px;
+        }
+
+        .newsletter-input {
+            background: transparent;
+            border: none;
+            border-bottom: 1px solid #555;
+            color: #fff;
+            width: 300px;
+            text-align: center;
+            padding: 5px;
+        }
+
+            .newsletter-input:focus {
+                outline: none;
+                border-bottom: 1px solid #fff;
+            }
+
+        .btn-signup {
+            background: transparent;
+            color: #fff;
+            border: none;
+            font-weight: bold;
+            font-size: 0.8rem;
+            margin-left: -50px;
+            text-transform: uppercase;
+        }
+
+        /* SIDEBAR */
+        .menu-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+            z-index: 9998;
+            display: none;
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+
+        .side-menu {
+            position: fixed;
+            top: 0;
+            left: -300px;
+            width: 300px;
+            height: 100vh;
+            background: linear-gradient(180deg, #4b4b4b 0%, #2b2b2b 100%);
+            z-index: 9999;
+            padding: 30px;
+            color: white;
+            transition: left 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+            box-shadow: 5px 0 15px rgba(0,0,0,0.3);
+            border-right: 1px solid #00ced1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .menu-open .side-menu {
+            left: 0;
+        }
+
+        .menu-open .menu-overlay {
+            display: block;
+            opacity: 1;
+        }
+
+        .close-btn {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            font-size: 24px;
+            cursor: pointer;
+            color: #ddd;
+            transition: 0.2s;
+        }
+
+            .close-btn:hover {
+                color: white;
+                transform: rotate(90deg);
+            }
+
+        .menu-list {
+            margin-top: 50px;
+            flex-grow: 1;
+        }
+
+        .menu-item {
+            display: flex;
+            align-items: center;
+            padding: 15px 0;
+            color: #e0e0e0;
+            text-decoration: none;
+            font-size: 16px;
+            transition: 0.2s;
+            font-weight: 500;
+        }
+
+            .menu-item:hover {
+                color: white;
+                transform: translateX(5px);
+            }
+
+            .menu-item i {
+                width: 30px;
+                margin-right: 10px;
+                font-size: 18px;
+            }
+
+        .menu-divider {
+            border-top: 1px solid rgba(255,255,255,0.2);
+            margin: 20px 0;
+        }
+
+        .mode-switch {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 30px;
+        }
+
+        .switch {
+            position: relative;
+            display: inline-block;
+            width: 40px;
+            height: 22px;
+        }
+
+            .switch input {
+                opacity: 0;
+                width: 0;
+                height: 0;
+            }
+
+        .slider {
+            position: absolute;
+            cursor: pointer;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-color: #ccc;
+            transition: .4s;
+            border-radius: 34px;
+        }
+
+            .slider:before {
+                position: absolute;
+                content: "";
+                height: 16px;
+                width: 16px;
+                left: 3px;
+                bottom: 3px;
+                background-color: white;
+                transition: .4s;
+                border-radius: 50%;
+            }
+
+        input:checked + .slider {
+            background-color: #000;
+        }
+
+            input:checked + .slider:before {
+                transform: translateX(18px);
+            }
+
+        .logout-link {
+            color: white;
+            font-weight: bold;
+            text-decoration: none;
+            font-size: 18px;
+            margin-bottom: 20px;
+            display: block;
+        }
+
+            .logout-link:hover {
+                color: #ff6b6b;
+            }
+
+        .cursor-pointer {
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="top-bar py-2">
+            <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+                <div class="d-flex align-items-center mb-2 mb-md-0">
+                    <i class="fas fa-map-marker-alt me-2"></i> <span>159 Thùy Vân, Phường Thắng Tam, TP. Vũng Tàu, Việt Nam</span>
+                </div>
+                <div class="d-flex gap-4 flex-wrap justify-content-center">
+                    <div class="d-flex align-items-center"><i class="fas fa-phone-alt me-2"></i> <span>0902972401</span></div>
+                    <div class="d-flex align-items-center"><i class="fas fa-envelope me-2"></i> <span>thuylanhik0@gmail.com</span></div>
+                </div>
+            </div>
+        </div>
+
+        <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+            <div class="container">
+                <a class="navbar-brand" href="@Url.Action("Index", "Home")">The Imperial</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="mainMenu">
+                    <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                        <li class="nav-item"><a class="nav-link" href="@Url.Action("Index", "Home")">Trang chủ</a></li>
+                        <li class="nav-item"><a class="nav-link" href="@Url.Action("Room", "Home")">Phòng nghỉ</a></li>
+                        <li class="nav-item"><a class="nav-link" href="@Url.Action("Blog", "Home")">Tin tức</a></li>
+
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Trang
+                            </a>
+                            <ul class="dropdown-menu border-0 shadow" aria-labelledby="navbarDropdown">
+                                <li><a class="dropdown-item" href="@Url.Action("About", "Home")">Về chúng tôi</a></li>
+                                <li><a class="dropdown-item" href="@Url.Action("Contact", "Home")">Liên hệ</a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a class="dropdown-item" href="@Url.Action("HelpAndSupport", "Home")">Trợ giúp & Hỗ trợ</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+
+                    <div class="d-flex align-items-center">
+                        <a href="@Url.Action("BookNow", "Home")" class="btn-book-now-custom text-decoration-none me-4">ĐẶT PHÒNG</a>
+
+                        <div class="me-3 text-muted fw-bold" style="font-size: 14px;">
+                            <a href="/Home/ChangeLanguage?lang=vi" class="text-decoration-none text-secondary">VN</a> | <a href="/Home/ChangeLanguage?lang=en" class="text-decoration-none text-secondary">EN</a>
+                        </div>
+
+                        @if (Session["nguoi"] != null)
+                        {
+                            var user = (QLKS.Models.NGUOIDUNG)Session["nguoi"];
+                            <div class="d-flex align-items-center cursor-pointer" onclick="toggleMenu()" title="Mở menu">
+                                <span class="text-dark fw-bold me-2" style="font-size: 16px;">Xin chào, @user.TenTK</span>
+                                <div class="rounded-circle bg-light d-flex justify-content-center align-items-center" style="width: 32px; height: 32px; border: 1px solid #ddd;">
+                                    <i class="fas fa-bars text-dark"></i>
+                                </div>
+                            </div>
+                        }
+                        else
+                        {
+                            <a href="@Url.Action("DangNhap", "Home")" class="text-dark fw-bold text-decoration-none ms-2" style="font-size: 14px;">Đăng nhập</a>
+                        }
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main role="main">
+        @RenderBody()
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="mb-4">
+                <a href="/Home/Index">Trang chủ</a> <a href="/Home/Room">Phòng nghỉ</a> <a href="/Home/About">Về chúng tôi</a> <a href="/Home/Blog">Tin tức</a> <a href="/Home/Contact">Liên hệ</a>
+            </div>
+            <div class="mb-4">
+                <a href="#"><i class="fab fa-facebook-f"></i></a> <a href="#"><i class="fab fa-twitter"></i></a> <a href="#"><i class="fab fa-instagram"></i></a> <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+            <div class="mb-5">
+                <h5 class="text-white mb-3" style="font-weight: normal; font-family: serif;">Đăng ký nhận bản tin của chúng tôi...</h5>
+                @using (Html.BeginForm("SubscribeNewsletter", "Home", FormMethod.Post, new { @class = "d-inline-block position-relative" }))
+                {
+                    <input type="email" name="Gmail" class="newsletter-input" placeholder="example@gmail.com" required>
+                    <button type="submit" class="btn-signup">ĐĂNG KÝ</button>
+                }
+            </div>
+            <hr style="border-color: #333; width: 50%; margin: 0 auto 20px;">
+            <div class="footer-logo">THE IMPERIAL</div>
+            <div style="font-size: 0.75rem;">
+                © 2025 Usper. Bảo lưu mọi quyền.
+                @{
+                    var currentUser = Session["nguoi"] as QLKS.Models.NGUOIDUNG;
+                    bool laKhachHang = (currentUser != null && currentUser.MaCV == "CV004");
+                }
+                @if (laKhachHang)
+                {
+                    <a href="javascript:void(0);" onclick="alert('⛔ CẢNH BÁO:\n\nBạn không phải quản trị viên!');" style="color: inherit; text-decoration: none; opacity: 0.8; cursor: pointer;"><i class="fas fa-user-lock"></i> Đăng nhập nội bộ</a>
+                }
+                else
+                {
+                    <a href="@Url.Action("Login", "Admin")" style="color: inherit; text-decoration: none; opacity: 0.8;"><i class="fas fa-user-lock"></i> Đăng nhập nội bộ</a>
+                }
+            </div>
+        </div>
+    </footer>
+
+    <div id="overlay" class="menu-overlay" onclick="toggleMenu()"></div>
+    <div id="sidebar" class="side-menu">
+        <div class="close-btn" onclick="toggleMenu()">&times;</div>
+        <div class="menu-list">
+            <a href="@Url.Action("EditProfile", "Home")" class="menu-item"><i class="fas fa-user-edit"></i> Chỉnh sửa hồ sơ</a>
+            <a href="@Url.Action("Notification", "Home")" class="menu-item"><i class="fas fa-bell"></i> Thông báo</a>
+            <a href="@Url.Action("Location", "Home")" class="menu-item"><i class="fas fa-map-marker-alt"></i> Vị trí</a>
+            <div class="menu-divider"></div>
+            <a href="@Url.Action("HelpAndSupport", "Home")" class="menu-item"><i class="fas fa-headset"></i> Trợ giúp & Hỗ trợ</a>
+            <a href="@Url.Action("RateUs", "Home")" class="menu-item"><i class="fas fa-star"></i> Đánh giá</a>
+            <a href="@Url.Action("About", "Home")" class="menu-item"><i class="fas fa-info-circle"></i> Về khách sạn</a>
+        </div>
+        <div class="menu-footer">
+            @*<div class="mode-switch">
+                <span>Chế độ sáng</span>
+                <label class="switch">
+                    <input type="checkbox"> <span class="slider"></span>
+                </label>
+            </div>*@
+            <a href="@Url.Action("DangXuat", "Home")" class="logout-link">Đăng xuất</a>
+        </div>
+    </div>
+
+    <script>
+        function toggleMenu() {
+            document.body.classList.toggle("menu-open");
+        }
+
+        document.addEventListener('DOMContentLoaded', function () {
+            setTimeout(function () {
+                const dropdowns = document.querySelectorAll('.dropdown-toggle');
+                dropdowns.forEach(dropdown => {
+                    if (!bootstrap.Dropdown.getInstance(dropdown)) {
+                        new bootstrap.Dropdown(dropdown);
+                    }
+                });
+            }, 200);
+        });
+    </script>
+
+    @if (TempData["NewsletterMsg"] != null)
+    {
+        <script>
+            document.addEventListener('DOMContentLoaded', function () {
+                alert('@Html.Raw(HttpUtility.JavaScriptStringEncode(TempData["NewsletterMsg"]?.ToString() ?? ""))');
+            });
+        </script>
+    }
+
+    @RenderSection("Scripts", required: false)
+</body>
+</html>

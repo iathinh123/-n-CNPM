@@ -1,0 +1,34 @@
+﻿@model QLKS.Models.LOAIPHONG
+@{
+    ViewBag.Title = "Thêm Loại phòng";
+    Layout = "~/Views/Shared/_LayoutPageAdmin.cshtml";
+}
+
+<div class="container-fluid">
+    <div class="card shadow mb-4" style="max-width: 600px; margin: 0 auto;">
+        <div class="card-header py-3">
+            <h6 class="m-0 font-weight-bold text-black">Thêm Loại Phòng Mới</h6>
+        </div>
+        <div class="card-body">
+            @using (Html.BeginForm())
+            {
+                @Html.AntiForgeryToken()
+
+                <div class="mb-3">
+                    <label class="form-label fw-bold">Tên Loại Phòng</label>
+                    <input type="text" name="TenLP" class="form-control" required placeholder="Ví dụ: Phòng Tổng thống" />
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label fw-bold">Sức chứa (Số người)</label>
+                    <input type="number" name="SoNguoi" class="form-control" required min="1" value="2" />
+                </div>
+
+                <div class="d-grid gap-2">
+                    <button type="submit" class="btn btn-primary fw-bold">Lưu lại</button>
+                    <a href="@Url.Action("QuanLyLoaiPhong", "Admin")" class="btn btn-secondary">Hủy bỏ</a>
+                </div>
+            }
+        </div>
+    </div>
+</div>

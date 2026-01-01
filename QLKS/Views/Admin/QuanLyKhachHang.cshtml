@@ -1,0 +1,50 @@
+﻿@model IEnumerable<QLKS.Models.NGUOIDUNG>
+@{
+    ViewBag.Title = "Quản lý Khách hàng";
+    Layout = "~/Views/Shared/_LayoutPageAdmin.cshtml";
+}
+
+<div class="container-fluid">
+    <h2 class="mt-4 mb-4 fw-bold text-secondary">Danh sách Khách hàng</h2>
+
+    <div class="card shadow mb-4">
+        <div class="card-body">
+            <table class="table table-bordered table-hover">
+                <thead class="table-primary">
+                    <tr>
+                        <th>Mã TK</th>
+                        <th>Họ Tên</th>
+                        <th>SĐT</th>
+                        <th>Email</th>
+                        <th>Hành động</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var item in Model)
+                    {
+                        <tr>
+                            <td>@item.MaTK</td>
+                            <td class="fw-bold">@item.HoTen</td>
+                            <td>@item.SDT</td>
+                            <td>@item.Gmail</td>
+                            <td class="text-center">
+                                <a href="@Url.Action("LichSuKhachHang", "Admin", new { id = item.MaTK })" class="btn btn-info btn-sm text-white">
+                                    <i class="fas fa-history"></i> Lịch sử
+                                </a>
+
+                                @if (Session["nguoi"] is QLKS.Models.NGUOIDUNG u && u.MaCV == "CV001")
+                                {
+                                    <a href="@Url.Action("XoaNguoiDung", "Admin", new { id = item.MaTK })"
+                                       class="btn btn-danger btn-sm"
+                                       onclick="return confirm('Xóa khách hàng này?');">
+                                        <i class="fas fa-trash"></i>
+                                    </a>
+                                }
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,218 @@
+﻿@model QLKS.Models.BaoCaoDoanhThuViewModel
+
+@{
+    ViewBag.Title = "Báo cáo Doanh thu";
+    Layout = "~/Views/Shared/_LayoutPageAdmin.cshtml";
+}
+
+<div class="container-fluid">
+    <h2 class="mt-4 mb-4 fw-bold text-secondary">Báo cáo Doanh thu</h2>
+
+    <div class="row mb-4">
+
+        <div class="col-lg-6 mb-3">
+            <div class="card shadow h-100 border-left-primary">
+                <div class="card-header bg-white py-3">
+                    <h6 class="m-0 font-weight-bold text-primary"><i class="fas fa-calendar-day me-2"></i>Lọc theo khoảng Ngày</h6>
+                </div>
+                <div class="card-body bg-light">
+                    @using (Html.BeginForm("DoanhThu", "Admin", FormMethod.Get))
+                    {
+                        <div class="row g-2 align-items-end">
+                            <div class="col-md-4">
+                                <label class="small fw-bold text-muted">Từ ngày:</label>
+                                <input type="date" name="tuNgay" class="form-control form-control-sm" value="@ViewBag.TuNgay" />
+                            </div>
+                            <div class="col-md-4">
+                                <label class="small fw-bold text-muted">Đến ngày:</label>
+                                <input type="date" name="denNgay" class="form-control form-control-sm" value="@ViewBag.DenNgay" />
+                            </div>
+                            <div class="col-md-4">
+                                <button type="submit" class="btn btn-primary btn-sm w-100 fw-bold">
+                                    <i class="fas fa-filter me-1"></i> Áp dụng Ngày
+                                </button>
+                            </div>
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-6 mb-3">
+            <div class="card shadow h-100 border-left-success">
+                <div class="card-header bg-white py-3">
+                    <h6 class="m-0 font-weight-bold text-success"><i class="fas fa-calendar-alt me-2"></i>Lọc theo khoảng Tháng</h6>
+                </div>
+                <div class="card-body bg-light">
+                    @using (Html.BeginForm("DoanhThu", "Admin", FormMethod.Get))
+                    {
+                        <div class="row g-2 align-items-end">
+                            <div class="col-md-4">
+                                <label class="small fw-bold text-muted">Từ tháng:</label>
+                                <input type="month" name="tuThang" class="form-control form-control-sm" />
+                            </div>
+                            <div class="col-md-4">
+                                <label class="small fw-bold text-muted">Đến tháng:</label>
+                                <input type="month" name="denThang" class="form-control form-control-sm" />
+                            </div>
+                            <div class="col-md-4">
+                                <button type="submit" class="btn btn-success btn-sm w-100 fw-bold">
+                                    <i class="fas fa-check me-1"></i> Áp dụng Tháng
+                                </button>
+                            </div>
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 text-center">
+            <a href="@Url.Action("DoanhThu", "Admin")" class="btn btn-outline-secondary btn-sm rounded-pill px-4">
+                <i class="fas fa-sync-alt me-1"></i> Đặt lại (Xem tất cả)
+            </a>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-lg-6 mb-4">
+            <div class="card shadow mb-4">
+                <div class="card-header py-3 bg-primary text-white">
+                    <h6 class="m-0 font-weight-bold">Chi tiết theo Ngày</h6>
+                </div>
+                <div class="card-body p-0">
+                    <div class="table-responsive" style="max-height: 400px; overflow-y: auto;">
+                        <table class="table table-bordered table-hover mb-0" width="100%" cellspacing="0">
+                            <thead class="table-light sticky-top">
+                                <tr>
+                                    <th>Ngày</th>
+                                    <th class="text-center">Số HĐ</th>
+                                    <th class="text-end">Tổng Tiền</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @foreach (var item in Model.BaoCaoNgay)
+                                {
+                                    <tr>
+                                        <td>@item.ThoiGian</td>
+                                        <td class="text-center">@item.SoHoaDon</td>
+                                        <td class="text-end fw-bold text-primary">@string.Format("{0:N0}", item.TongTien)</td>
+                                    </tr>
+                                }
+                                @if (Model.BaoCaoNgay.Count == 0)
+                                {
+                                    <tr><td colspan="3" class="text-center text-muted py-3">Không có dữ liệu trong khoảng thời gian này</td></tr>
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-6 mb-4">
+            <div class="card shadow mb-4">
+                <div class="card-header py-3 bg-success text-white">
+                    <h6 class="m-0 font-weight-bold">Tổng hợp theo Tháng</h6>
+                </div>
+                <div class="card-body p-0">
+                    <div class="table-responsive">
+                        <table class="table table-bordered table-hover mb-0" width="100%" cellspacing="0">
+                            <thead class="table-light">
+                                <tr>
+                                    <th>Tháng</th>
+                                    <th class="text-center">Số HĐ</th>
+                                    <th class="text-end">Tổng Tiền</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @foreach (var item in Model.BaoCaoThang)
+                                {
+                                    <tr>
+                                        <td>@item.ThoiGian</td>
+                                        <td class="text-center">@item.SoHoaDon</td>
+                                        <td class="text-end fw-bold text-success">@string.Format("{0:N0}", item.TongTien)</td>
+                                    </tr>
+                                }
+                                @if (Model.BaoCaoThang.Count == 0)
+                                {
+                                    <tr><td colspan="3" class="text-center text-muted py-3">Chưa có dữ liệu</td></tr>
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card shadow">
+                <div class="card-header py-3">
+                    <h6 class="m-0 font-weight-bold text-dark">Biểu đồ xu hướng (Theo Tháng)</h6>
+                </div>
+                <div class="card-body">
+                    <canvas id="revenueChart" style="height: 250px; width: 100%;"></canvas>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script>
+    // Lấy dữ liệu từ Model C# truyền sang Javascript
+    // .Reverse() để biểu đồ vẽ từ cũ -> mới (Trái qua phải)
+    var labels = @Html.Raw(Json.Encode(Model.BaoCaoThang.Select(x => x.ThoiGian).Reverse()));
+    var data = @Html.Raw(Json.Encode(Model.BaoCaoThang.Select(x => x.TongTien).Reverse()));
+
+    var ctx = document.getElementById('revenueChart').getContext('2d');
+    var myChart = new Chart(ctx, {
+        type: 'bar', // Loại biểu đồ: bar (cột), line (đường)
+        data: {
+            labels: labels,
+            datasets: [{
+                label: 'Doanh thu (VND)',
+                data: data,
+                backgroundColor: 'rgba(28, 200, 138, 0.6)', // Màu xanh lá mờ
+                borderColor: 'rgba(28, 200, 138, 1)',     // Viền xanh lá đậm
+                borderWidth: 1,
+                borderRadius: 5 // Bo góc cột cho đẹp
+            }]
+        },
+        options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            scales: {
+                y: {
+                    beginAtZero: true,
+                    ticks: {
+                        callback: function(value) {
+                            // Format số tiền trên trục Y (Thêm dấu phẩy)
+                            return value.toLocaleString('vi-VN') + ' đ';
+                        }
+                    }
+                }
+            },
+            plugins: {
+                legend: { position: 'bottom' },
+                tooltip: {
+                    callbacks: {
+                        label: function(context) {
+                            let value = context.raw;
+                            return ' ' + value.toLocaleString('vi-VN') + ' VND';
+                        }
+                    }
+                }
+            }
+        }
+    });
+</script>
+
+<style>
+    /* CSS nhỏ để trang trí thêm cho Card */
+    .border-left-primary {
+        border-left: 4px solid #4e73df !important;
+    }
+
+    .border-left-success {
+        border-left: 4px solid #1cc88a !important;
+    }
+</style>

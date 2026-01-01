@@ -1,0 +1,97 @@
+﻿@model List<QLKS.Models.PHONG>
+
+@{
+    ViewBag.Title = "Kiểm tra phòng trống";
+    Layout = "~/Views/Shared/_LayoutPage.cshtml";
+}
+
+<div class="container-fluid py-5 bg-dark text-white text-center mb-5" style="background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1200'); background-size: cover;">
+    <h1 class="fw-bold">Đặt Kỳ Nghỉ Của Bạn</h1>
+    <p class="lead">Tìm kiếm phòng trống cho những ngày nghỉ dưỡng tuyệt vời</p>
+</div>
+
+<div class="container">
+
+    <div class="card shadow border-0 p-4 mb-5" style="margin-top: -80px; z-index: 10; position: relative;">
+        @using (Html.BeginForm("BookNow", "Home", FormMethod.Post))
+        {
+            <div class="row align-items-end">
+                <div class="col-md-4 mb-3">
+                    <label class="form-label fw-bold">Ngày nhận phòng</label>
+                    <input type="date" name="checkIn" class="form-control py-2" value="@ViewBag.CheckIn" required />
+                </div>
+                <div class="col-md-4 mb-3">
+                    <label class="form-label fw-bold">Ngày trả phòng</label>
+                    <input type="date" name="checkOut" class="form-control py-2" value="@ViewBag.CheckOut" required />
+                </div>
+                <div class="col-md-4 mb-3">
+                    <button type="submit" class="btn btn-dark w-100 py-2 fw-bold text-uppercase" style="background-color: #d4a373; border: none;">
+                        <i class="fas fa-search me-2"></i> Kiểm tra phòng
+                    </button>
+                </div>
+            </div>
+
+            if (ViewBag.Error != null)
+            {
+                <div class="alert alert-danger mt-3 mb-0">
+                    <i class="fas fa-exclamation-circle me-2"></i> @ViewBag.Error
+                </div>
+            }
+        }
+    </div>
+
+    @if (Model != null && Model.Count > 0)
+    {
+        <h3 class="fw-bold mb-4">Phòng đang trống (@Model.Count)</h3>
+        <div class="row">
+            @foreach (var item in Model)
+            {
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm border-0 room-card">
+
+                        <img src="@Url.Content("~/Content/HinhAnh/Rooms/" + item.MaPhong.Trim() + ".jpg")"
+                             class="card-img-top"
+                             alt="Phòng @item.MaPhong"
+                             style="height: 200px; object-fit: cover;"
+                             onerror="this.onerror=null; this.src='https://via.placeholder.com/400x250?text=No+Image';">
+
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Phòng @item.MaPhong</h5>
+                            <p class="text-muted small mb-2">
+                                @(item.LOAIPHONG != null ? item.LOAIPHONG.TenLP : "Phòng Tiêu Chuẩn")
+                            </p>
+                            <h5 class="text-primary fw-bold">
+                                @string.Format("{0:N0} VNĐ", item.Gia) <span class="text-muted fs-6 fw-normal">/ đêm</span>
+                            </h5>
+                        </div>
+                        <div class="card-footer bg-white border-0 pb-3">
+                            <a href="@Url.Action("DatPhong", "Home", new { maPhong = item.MaPhong })" class="btn btn-outline-dark w-100 fw-bold">
+                                Chọn Phòng Này
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    }
+    else if (IsPost)
+    {
+        <div class="text-center py-5">
+            <i class="fas fa-search fa-3x text-muted mb-3"></i>
+            <h4>Không tìm thấy phòng trống</h4>
+            <p class="text-muted">Rất tiếc, chúng tôi không còn phòng nào trống trong khoảng thời gian này. Vui lòng thử chọn ngày khác.</p>
+        </div>
+    }
+
+</div>
+
+<style>
+    .room-card {
+        transition: transform 0.3s;
+    }
+
+        .room-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important;
+        }
+</style>

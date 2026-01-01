@@ -1,0 +1,172 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\DoAnCNPM_CodeXong\\QLKS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{030B42C4-1C4A-4575-B853-BB32B1757613}|QLKS.csproj|d:\\doancnpm_codexong\\qlks\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030B42C4-1C4A-4575-B853-BB32B1757613}|QLKS.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030B42C4-1C4A-4575-B853-BB32B1757613}|QLKS.csproj|D:\\DoAnCNPM_CodeXong\\QLKS\\views\\admin\\quanlykhachhang.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{030B42C4-1C4A-4575-B853-BB32B1757613}|QLKS.csproj|solutionrelative:views\\admin\\quanlykhachhang.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030B42C4-1C4A-4575-B853-BB32B1757613}|QLKS.csproj|D:\\DoAnCNPM_CodeXong\\QLKS\\views\\admin\\quanlyhoadon.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{030B42C4-1C4A-4575-B853-BB32B1757613}|QLKS.csproj|solutionrelative:views\\admin\\quanlyhoadon.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030B42C4-1C4A-4575-B853-BB32B1757613}|QLKS.csproj|D:\\DoAnCNPM_CodeXong\\QLKS\\views\\admin\\quanlydichvu.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{030B42C4-1C4A-4575-B853-BB32B1757613}|QLKS.csproj|solutionrelative:views\\admin\\quanlydichvu.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030B42C4-1C4A-4575-B853-BB32B1757613}|QLKS.csproj|D:\\DoAnCNPM_CodeXong\\QLKS\\views\\shared\\_layoutpage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{030B42C4-1C4A-4575-B853-BB32B1757613}|QLKS.csproj|solutionrelative:views\\shared\\_layoutpage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030B42C4-1C4A-4575-B853-BB32B1757613}|QLKS.csproj|D:\\DoAnCNPM_CodeXong\\QLKS\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{030B42C4-1C4A-4575-B853-BB32B1757613}|QLKS.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030B42C4-1C4A-4575-B853-BB32B1757613}|QLKS.csproj|D:\\DoAnCNPM_CodeXong\\QLKS\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030B42C4-1C4A-4575-B853-BB32B1757613}|QLKS.csproj|solutionrelative:controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030B42C4-1C4A-4575-B853-BB32B1757613}|QLKS.csproj|D:\\DoAnCNPM_CodeXong\\QLKS\\views\\shared\\_layoutpageadmin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{030B42C4-1C4A-4575-B853-BB32B1757613}|QLKS.csproj|solutionrelative:views\\shared\\_layoutpageadmin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030B42C4-1C4A-4575-B853-BB32B1757613}|QLKS.csproj|D:\\DoAnCNPM_CodeXong\\QLKS\\models\\qlks.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{030B42C4-1C4A-4575-B853-BB32B1757613}|QLKS.csproj|solutionrelative:models\\qlks.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "QuanLyKhachHang.cshtml",
+              "DocumentMoniker": "D:\\DoAnCNPM_CodeXong\\QLKS\\Views\\Admin\\QuanLyKhachHang.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\QuanLyKhachHang.cshtml",
+              "ToolTip": "D:\\DoAnCNPM_CodeXong\\QLKS\\Views\\Admin\\QuanLyKhachHang.cshtml",
+              "RelativeToolTip": "Views\\Admin\\QuanLyKhachHang.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-30T12:51:50.534Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "QuanLyHoaDon.cshtml",
+              "DocumentMoniker": "D:\\DoAnCNPM_CodeXong\\QLKS\\Views\\Admin\\QuanLyHoaDon.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\QuanLyHoaDon.cshtml",
+              "ToolTip": "D:\\DoAnCNPM_CodeXong\\QLKS\\Views\\Admin\\QuanLyHoaDon.cshtml",
+              "RelativeToolTip": "Views\\Admin\\QuanLyHoaDon.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAB8AAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-30T12:51:41.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "QuanLyDichVu.cshtml",
+              "DocumentMoniker": "D:\\DoAnCNPM_CodeXong\\QLKS\\Views\\Admin\\QuanLyDichVu.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\QuanLyDichVu.cshtml",
+              "ToolTip": "D:\\DoAnCNPM_CodeXong\\QLKS\\Views\\Admin\\QuanLyDichVu.cshtml",
+              "RelativeToolTip": "Views\\Admin\\QuanLyDichVu.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACYAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-30T12:51:29.409Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\DoAnCNPM_CodeXong\\QLKS\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\DoAnCNPM_CodeXong\\QLKS\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAL0AAAAAAAAAAAAAANUAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-30T08:49:25.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_LayoutPage.cshtml",
+              "DocumentMoniker": "D:\\DoAnCNPM_CodeXong\\QLKS\\Views\\Shared\\_LayoutPage.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_LayoutPage.cshtml",
+              "ToolTip": "D:\\DoAnCNPM_CodeXong\\QLKS\\Views\\Shared\\_LayoutPage.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_LayoutPage.cshtml",
+              "ViewState": "AgIAAG8BAAAAAAAAAAAAAIkBAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-21T05:25:59.159Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_LayoutPageAdmin.cshtml",
+              "DocumentMoniker": "D:\\DoAnCNPM_CodeXong\\QLKS\\Views\\Shared\\_LayoutPageAdmin.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_LayoutPageAdmin.cshtml",
+              "ToolTip": "D:\\DoAnCNPM_CodeXong\\QLKS\\Views\\Shared\\_LayoutPageAdmin.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_LayoutPageAdmin.cshtml",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAAACsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-19T05:48:27.122Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "QLKS.edmx [Diagram1]",
+              "DocumentMoniker": "D:\\DoAnCNPM_CodeXong\\QLKS\\Models\\QLKS.edmx",
+              "RelativeDocumentMoniker": "Models\\QLKS.edmx",
+              "ToolTip": "D:\\DoAnCNPM_TiengViet\\DoAnCNPM\\DoAnCNPM\\QLKS\\Models\\QLKS.edmx [Diagram1]",
+              "RelativeToolTip": "..\\..\\DoAnCNPM_TiengViet\\DoAnCNPM\\DoAnCNPM\\QLKS\\Models\\QLKS.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2025-12-18T06:37:14.709Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "D:\\DoAnCNPM_CodeXong\\QLKS\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AdminController.cs",
+              "ToolTip": "D:\\DoAnCNPM_CodeXong\\QLKS\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "Controllers\\AdminController.cs",
+              "ViewState": "AgIAAC0BAAAAAAAAAAAYwEoBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T13:33:38.72Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\DoAnCNPM_CodeXong\\QLKS\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "D:\\DoAnCNPM_CodeXong\\QLKS\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwCACAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T11:05:53.207Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

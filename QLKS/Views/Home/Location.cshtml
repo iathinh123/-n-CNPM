@@ -1,0 +1,94 @@
+﻿
+@{
+    ViewBag.Title = "Location";
+    Layout = "~/Views/Shared/_LayoutPage.cshtml";
+}
+
+<style>
+    .contact-header {
+        background-color: #0d2b4e;
+        color: white;
+        padding: 60px 0;
+        text-align: center;
+    }
+
+    .info-box {
+        background: white;
+        padding: 30px;
+        border-radius: 15px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        height: 100%;
+        transition: transform 0.3s;
+    }
+
+        .info-box:hover {
+            transform: translateY(-5px);
+        }
+
+    .info-icon {
+        width: 60px;
+        height: 60px;
+        background: #f8f9fa;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 20px;
+        color: #c5a880; /* Màu vàng Gold */
+        font-size: 24px;
+    }
+
+    .map-container {
+        border-radius: 15px;
+        overflow: hidden;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        border: 5px solid white;
+    }
+</style>
+
+<div class="contact-header">
+    <h1 style="font-family: 'Playfair Display', serif;">Liên Hệ & Vị Trí</h1>
+    <p class="text-white-50">Kết nối với chúng tôi để có kỳ nghỉ hoàn hảo</p>
+</div>
+
+<div class="container py-5">
+    <div class="row g-4 mb-5">
+        <div class="col-md-4">
+            <div class="info-box text-center">
+                <div class="info-icon mx-auto"><i class="fa fa-map-marker-alt"></i></div>
+                <h5 class="fw-bold">Địa chỉ</h5>
+                <p class="text-muted">159 Thùy Vân, Phường Thắng Tam<br>TP. Vũng Tàu, Việt Nam</p>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="info-box text-center">
+                <div class="info-icon mx-auto"><i class="fa fa-phone-alt"></i></div>
+                <h5 class="fw-bold">Điện thoại</h5>
+                <p class="text-muted">0902 972 401<br>(Hỗ trợ 24/7)</p>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="info-box text-center">
+                <div class="info-icon mx-auto"><i class="fa fa-envelope"></i></div>
+                <h5 class="fw-bold">Email</h5>
+                <p class="text-muted">thuylanhik0@gmail.com<br>booking@imperial.vn</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-12">
+            <h3 class="fw-bold mb-4 border-start border-4 border-warning ps-3">Bản đồ chỉ dẫn</h3>
+            <div class="map-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3924.627295881067!2d107.0918663147119!3d10.34217359261717!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31756fd455555555%3A0x5555555555555555!2sThe%20Imperial%20Hotel%20Vung%20Tau!5e0!3m2!1svi!2s!4v1620000000000!5m2!1svi!2s"
+                        width="100%"
+                        height="500"
+                        style="border:0;"
+                        allowfullscreen=""
+                        loading="lazy">
+                </iframe>
+            </div>
+        </div>
+    </div>
+</div>
+

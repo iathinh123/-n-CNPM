@@ -1,0 +1,134 @@
+﻿@model IEnumerable<QLKS.Models.PHONG>
+@{
+    ViewBag.Title = "Quản lý Phòng";
+    Layout = "~/Views/Shared/_LayoutPageAdmin.cshtml";
+
+    // Lấy user hiện tại để phân quyền hiển thị
+    var user = Session["nguoi"] as QLKS.Models.NGUOIDUNG;
+    bool isAdmin = (user != null && user.MaCV == "CV001");
+}
+
+<div class="container-fluid">
+
+    <div class="d-flex justify-content-between align-items-center mt-4 mb-4">
+        <h2 class="fw-bold text-secondary m-0">Sơ đồ & Quản lý Phòng</h2>
+
+        @if (isAdmin)
+        {
+            <a href="@Url.Action("ThemPhong", "Admin")" class="btn btn-primary shadow-sm">
+                <i class="fas fa-plus-circle me-2"></i> Thêm phòng mới
+            </a>
+        }
+    </div>
+
+    @if (TempData["LoiPhanQuyen"] != null)
+    {
+        <div class="alert alert-danger alert-dismissible fade show shadow-sm">
+            <i class="fas fa-exclamation-triangle me-2"></i>@TempData["LoiPhanQuyen"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+        </div>
+    }
+
+    <div class="card shadow mb-4">
+        <div class="card-header py-3 bg-white d-flex align-items-center">
+            <h6 class="m-0 font-weight-bold text-black">Danh sách tất cả phòng</h6>
+            <span class="badge bg-secondary ms-2">Total: @Model.Count()</span>
+        </div>
+        <div class="card-body">
+            <div class="table-responsive">
+                <table class="table table-bordered table-hover align-middle mb-0">
+                    <thead class="table-dark text-white">
+                        <tr>
+                            <th>Phòng</th>
+                            <th>Loại Phòng</th>
+                            <th>Giá niêm yết</th>
+                            <th class="text-center">Trạng thái</th>
+                            <th class="text-center" style="min-width: 160px;">Thao tác nhanh</th>
+                            @if (isAdmin)
+                            {
+                                <th class="text-center" style="width: 100px;">Cài đặt</th>
+                            }
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var item in Model)
+                        {
+                            <tr>
+                                <td class="fw-bold text-primary fs-5">@item.MaPhong</td>
+
+                                <td>
+                                    <span class="d-block fw-bold text-dark">
+                                        @(item.LOAIPHONG != null ? item.LOAIPHONG.TenLP : "---")
+                                    </span>
+                                    @if (!string.IsNullOrEmpty(item.GhiChu))
+                                    {
+                                        <small class="text-muted fst-italic">@item.GhiChu</small>
+                                    }
+                                </td>
+
+                                <td class="text-success fw-bold">@string.Format("{0:N0}", item.Gia) ₫</td>
+
+                                <td class="text-center">
+                                    @if (item.TrangThai == "Trống")
+                                    {
+                                        <span class="badge bg-success p-2 rounded-pill w-100">
+                                            <i class="fas fa-check me-1"></i> Trống
+                                        </span>
+                                    }
+                                    else if (item.TrangThai == "Đã đặt" || item.TrangThai == "Đang ở")
+                                    {
+                                        <span class="badge bg-danger p-2 rounded-pill w-100">
+                                            <i class="fas fa-user-lock me-1"></i> @item.TrangThai
+                                        </span>
+                                    }
+                                    else if (item.TrangThai == "Bảo trì")
+                                    {
+                                        <span class="badge bg-warning text-dark p-2 rounded-pill w-100">
+                                             Bảo trì
+                                        </span>
+                                    }
+                                    else
+                                    {
+                                        <span class="badge bg-secondary p-2 rounded-pill w-100">
+                                            @item.TrangThai
+                                        </span>
+                                    }
+                                </td>
+
+                                <td class="text-center">
+                                    <div class="btn-group shadow-sm" role="group">
+                                        @if (item.TrangThai != "Trống")
+                                        {
+                                            <a href="@Url.Action("CapNhatTrangThaiPhong", "Admin", new { id = item.MaPhong.Trim(), trangThai = "Trống" })"
+                                               class="btn btn-outline-success btn-sm" title="Đánh dấu đã dọn dẹp xong">
+                                                 Trống
+                                            </a>
+                                        }
+
+                                        @if (item.TrangThai != "Bảo trì")
+                                        {
+                                            <a href="@Url.Action("CapNhatTrangThaiPhong", "Admin", new { id = item.MaPhong.Trim(), trangThai = "Bảo trì" })"
+                                               class="btn btn-outline-secondary btn-sm" title="Báo hỏng / Sửa chữa">
+                                                <i class="fas fa-wrench"></i> Bảo trì
+                                            </a>
+                                        }
+                                    </div>
+                                </td>
+
+                                @if (isAdmin)
+                                {
+                                    <td class="text-center">
+                                        <a href="@Url.Action("SuaPhong", "Admin", new { id = item.MaPhong.Trim() })"
+                                           class="btn btn-primary btn-sm shadow-sm" title="Sửa thông tin phòng">
+                                            <i class="fas fa-edit"></i> Sửa
+                                        </a>
+                                    </td>
+                                }
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>

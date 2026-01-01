@@ -1,0 +1,72 @@
+﻿@model IEnumerable<QLKS.Models.DICHVU>
+@{
+    ViewBag.Title = "Quản lý Dịch vụ";
+    Layout = "~/Views/Shared/_LayoutPageAdmin.cshtml";
+}
+
+<div class="row">
+    <div class="col-md-4">
+        <div class="card shadow mb-4">
+            <div class="card-header py-3">
+                <h6 class="m-0 font-weight-bold text-black">Thêm Dịch vụ mới</h6>
+            </div>
+            <div class="card-body">
+                @using (Html.BeginForm("ThemDichVu", "Admin", FormMethod.Post))
+                {
+                    <div class="mb-3">
+                        <label>Tên dịch vụ:</label>
+                        <input type="text" name="TenDV" class="form-control" required placeholder="VD: Nước ngọt, Massage..." />
+                    </div>
+                    <div class="mb-3">
+                        <label>Đơn giá (VNĐ):</label>
+                        <input type="number" name="GiaDV" class="form-control" required min="0" step="1000" />
+                    </div>
+                    <div class="mb-3">
+                        <label>Đơn vị tính:</label>
+                        <input type="text" name="DonVi" class="form-control" required placeholder="VD: Chai, Lượt, Suất" />
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100"><i class="fas fa-plus"></i> Thêm mới</button>
+                }
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-8">
+        <div class="card shadow mb-4">
+            <div class="card-header py-3">
+                <h6 class="m-0 font-weight-bold text-black">Danh sách Dịch vụ hiện có</h6>
+            </div>
+            <div class="card-body">
+
+                <div class="table-responsive">
+                    <table class="table table-bordered table-hover">
+                        <thead class="table-light">
+                            <tr>
+                                <th>Mã</th>
+                                <th>Tên dịch vụ</th>
+                                <th>Giá</th>
+                                <th>Đơn vị</th>
+                                <th>Thao tác</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var item in Model)
+                            {
+                                <tr>
+                                    <td>@item.MaDV</td>
+                                    <td>@item.TenDV</td>
+                                    <td>@string.Format("{0:N0}", item.GiaDV)</td>
+                                    <td>@item.DonVi</td>
+                                    <td>
+                                        <a href="@Url.Action("SuaDichVu", new { id = item.MaDV })" class="btn btn-sm btn-info text-white"><i class="fas fa-edit"></i></a>
+                                        <a href="@Url.Action("XoaDichVu", new { id = item.MaDV })" class="btn btn-sm btn-danger" onclick="return confirm('Xóa dịch vụ này?')"><i class="fas fa-trash"></i></a>
+                                    </td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

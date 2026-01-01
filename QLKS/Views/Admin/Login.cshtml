@@ -1,0 +1,108 @@
+﻿@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login - The Imperial</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #212529;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .login-card {
+            background-color: #fff;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+            width: 100%;
+            max-width: 400px;
+        }
+
+        .login-header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+            .login-header h3 {
+                font-weight: bold;
+                color: #333;
+                text-transform: uppercase;
+                letter-spacing: 2px;
+            }
+
+        .btn-admin {
+            background-color: #000;
+            color: #fff;
+            width: 100%;
+            padding: 12px;
+            font-weight: bold;
+            border-radius: 5px;
+            transition: all 0.3s;
+        }
+
+            .btn-admin:hover {
+                background-color: #333;
+                color: #fff;
+            }
+
+        .alert-custom {
+            font-size: 0.9rem;
+            padding: 10px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+            background-color: #f8d7da;
+            color: #721c24;
+            border: 1px solid #f5c6cb;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="login-card">
+        <div class="login-header">
+            <h3>Admin</h3>
+            <p class="text-muted">Đăng nhập hệ thống quản trị</p>
+        </div>
+
+        @if (ViewBag.ThongBao != null)
+        {
+            <div class="alert-custom">
+                @ViewBag.ThongBao
+            </div>
+        }
+
+        @using (Html.BeginForm("Login", "Admin", FormMethod.Post))
+        {
+            <div class="mb-3">
+                <label class="form-label fw-bold text-secondary">Tên đăng nhập</label>
+                <input type="text" name="username" class="form-control form-control-lg" placeholder="Nhập mã nhân viên hoặc admin" required autofocus>
+            </div>
+
+            <div class="mb-4">
+                <label class="form-label fw-bold text-secondary">Mật khẩu</label>
+                <input type="password" name="password" class="form-control form-control-lg" placeholder="••••••" required>
+            </div>
+
+            <button type="submit" class="btn btn-admin">ĐĂNG NHẬP</button>
+        }
+
+        <div class="text-center mt-4">
+            <a href="@Url.Action("Index", "Home")" class="text-decoration-none text-muted small">
+                &larr; Quay về Trang chủ Khách sạn
+            </a>
+        </div>
+    </div>
+
+</body>
+</html>

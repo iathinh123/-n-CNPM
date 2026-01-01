@@ -1,0 +1,97 @@
+﻿@model QLKS.Models.NGUOIDUNG
+@{
+    ViewBag.Title = "Đăng Ký Tài Khoản";
+    Layout = "~/Views/Shared/_LayoutPage.cshtml";
+}
+
+<style>
+    .login-container {
+        max-width: 500px;
+        margin: 50px auto;
+        padding: 30px;
+        background: #fff;
+        border-radius: 8px;
+        box-shadow: 0 0 20px rgba(0,0,0,0.1);
+    }
+
+    .form-control {
+        margin-bottom: 5px;
+    }
+    /* Giảm margin bottom vì đã có dòng lỗi */
+
+    /* Style cho dòng báo lỗi */
+    .field-validation-error {
+        color: #dc3545;
+        font-size: 0.8rem;
+        font-style: italic;
+        margin-bottom: 15px; /* Đẩy khoảng cách xuống ô tiếp theo */
+        display: block;
+    }
+
+    /* Khi ô input bị lỗi, viền sẽ đỏ */
+    .input-validation-error {
+        border-color: #dc3545;
+        background-color: #fff8f8;
+    }
+
+    label {
+        font-weight: 600;
+        margin-bottom: 5px;
+        display: block;
+    }
+</style>
+
+<div class="login-container">
+    <h2 class="text-center mb-4">Đăng Ký</h2>
+
+    @using (Html.BeginForm("DangKy", "Home", FormMethod.Post))
+    {
+        @Html.AntiForgeryToken()
+
+        <label>Tên đăng nhập (*)</label>
+        @Html.TextBoxFor(m => m.TenTK, new { @class = "form-control", @placeholder = "Nhập tên tài khoản", @required = "required" })
+        @Html.ValidationMessageFor(m => m.TenTK)
+
+        <label>Mật khẩu (*)</label>
+        @Html.PasswordFor(m => m.MatKhau, new { @class = "form-control", @placeholder = "Nhập mật khẩu", @required = "required" })
+        @Html.ValidationMessageFor(m => m.MatKhau)
+
+        <label>Họ và tên</label>
+        @Html.TextBoxFor(m => m.HoTen, new { @class = "form-control", @placeholder = "Nhập họ tên đầy đủ" })
+        @Html.ValidationMessageFor(m => m.HoTen)
+
+        <label>Email</label>
+        @Html.TextBoxFor(m => m.Gmail, new { @class = "form-control", @placeholder = "vidu@gmail.com", @type = "email" })
+        @Html.ValidationMessageFor(m => m.Gmail)
+
+        <label>Số điện thoại (*)</label>
+        @Html.TextBoxFor(m => m.SDT, new { @class = "form-control", @placeholder = "Ví dụ: 0912345678", @required = "required" })
+        @Html.ValidationMessageFor(m => m.SDT)
+
+        <label>Ngày sinh</label>
+        @Html.TextBoxFor(m => m.NgaySinh, "{0:yyyy-MM-dd}", new { @class = "form-control", @type = "date" })
+        @Html.ValidationMessageFor(m => m.NgaySinh)
+
+        <div class="mb-3 mt-2">
+            <label class="d-inline-block me-3">Giới tính:</label>
+            <div class="form-check form-check-inline">
+                @Html.RadioButtonFor(m => m.GioiTinh, "Nam", new { @class = "form-check-input", @id = "male", @checked = "checked" })
+                <label class="form-check-label fw-normal" for="male">Nam</label>
+            </div>
+            <div class="form-check form-check-inline">
+                @Html.RadioButtonFor(m => m.GioiTinh, "Nữ", new { @class = "form-check-input", @id = "female" })
+                <label class="form-check-label fw-normal" for="female">Nữ</label>
+            </div>
+        </div>
+
+        <label>Địa chỉ</label>
+        @Html.TextBoxFor(m => m.DiaChi, new { @class = "form-control", @placeholder = "Nhập địa chỉ liên hệ" })
+        @Html.ValidationMessageFor(m => m.DiaChi)
+
+        <button type="submit" class="btn btn-primary w-100 py-2 mt-3 fw-bold">ĐĂNG KÝ</button>
+    }
+
+    <div class="text-center mt-3">
+        <a href="@Url.Action("DangNhap", "Home")" class="text-decoration-none">Bạn đã có tài khoản? Đăng nhập ngay</a>
+    </div>
+</div>

@@ -1,0 +1,432 @@
+﻿@model QLKS.Models.PHONG
+
+
+
+@{
+
+    ViewBag.Title = "Chi Tiết Phòng " + Model.MaPhong;
+
+    Layout = "~/Views/Shared/_LayoutPage.cshtml";
+
+}
+
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+
+
+
+<style>
+
+    body {
+        background-color: #f8f9fa;
+    }
+
+
+
+    .gallery-container {
+        display: grid;
+        grid-template-columns: 2fr 1fr;
+        grid-template-rows: 250px 250px;
+        gap: 10px;
+        margin-bottom: 30px;
+        border-radius: 20px;
+        overflow: hidden;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    }
+
+
+
+    .main-img {
+        grid-column: 1 / 2;
+        grid-row: 1 / 3;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.5s;
+    }
+
+
+
+    .sub-img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+
+
+    .gallery-container:hover .main-img {
+        transform: scale(1.05);
+    }
+
+
+
+    .sub-img:hover {
+        opacity: 0.8;
+    }
+
+
+
+    .more-overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0,0,0,0.5);
+        color: white;
+        font-size: 24px;
+        font-weight: bold;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        pointer-events: none;
+    }
+
+
+
+    .room-header h1 {
+        font-family: 'Playfair Display', serif;
+        font-weight: 700;
+        color: #222;
+    }
+
+
+
+    .price-tag {
+        color: #0d2b4e;
+        font-weight: bold;
+        font-size: 1.5rem;
+    }
+
+
+
+    .desc-text {
+        color: #666;
+        line-height: 1.8;
+        font-size: 15px;
+        text-align: justify;
+    }
+
+
+
+    .facility-box {
+        display: flex;
+        gap: 15px;
+        margin: 25px 0;
+        flex-wrap: wrap;
+    }
+
+
+
+    .f-item {
+        width: 80px;
+        height: 80px;
+        background: white;
+        border: 1px solid #eee;
+        border-radius: 12px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        color: #555;
+        font-size: 13px;
+        transition: 0.3s;
+        box-shadow: 0 3px 6px rgba(0,0,0,0.05);
+    }
+
+
+
+        .f-item i {
+            font-size: 24px;
+            margin-bottom: 8px;
+            color: #c5a880;
+        }
+
+
+
+        .f-item:hover {
+            transform: translateY(-5px);
+            border-color: #c5a880;
+        }
+
+
+
+    .review-section {
+        background: white;
+        padding: 25px;
+        border-radius: 15px;
+        margin-top: 20px;
+    }
+
+
+
+    .user-review {
+        display: flex;
+        gap: 15px;
+        margin-bottom: 20px;
+        border-bottom: 1px solid #eee;
+        padding-bottom: 15px;
+    }
+
+
+
+    .user-avatar {
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        object-fit: cover;
+    }
+
+
+
+    .rating-badge {
+        background: #00b894;
+        color: white;
+        padding: 2px 8px;
+        border-radius: 5px;
+        font-size: 12px;
+        font-weight: bold;
+    }
+
+
+
+    .booking-sidebar {
+        background: white;
+        padding: 30px;
+        border-radius: 15px;
+        box-shadow: 0 5px 25px rgba(0,0,0,0.1);
+        position: sticky;
+        top: 100px;
+    }
+
+
+
+    .btn-book-now {
+        background-color: #0F8592;
+        color: white;
+        width: 100%;
+        padding: 15px;
+        font-weight: bold;
+        text-transform: uppercase;
+        border: none;
+        border-radius: 8px;
+        transition: 0.3s;
+        margin-top: 20px;
+    }
+
+
+
+        .btn-book-now:hover {
+            background-color: #09606a;
+            color: white;
+        }
+</style>
+
+
+
+<div class="container py-5">
+
+
+
+    <div class="gallery-container">
+
+        <img src="@(Model.ChiTietPhong != null ? Model.ChiTietPhong.AnhChinh : "https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=800")" class="main-img" alt="Main Room">
+
+
+
+        <img src="@(Model.ChiTietPhong != null ? Model.ChiTietPhong.AnhPhu1 : "https://images.unsplash.com/photo-1584132967334-10e028bd69f7?w=400")" class="sub-img" alt="Sub 1">
+
+
+
+        <div style="position: relative; overflow: hidden;">
+
+            <img src="@(Model.ChiTietPhong != null ? Model.ChiTietPhong.AnhPhu2 : "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=400")" class="sub-img" alt="Sub 2">
+
+            <div class="more-overlay">3+</div>
+
+        </div>
+
+    </div>
+
+
+
+    <div class="row">
+
+        <div class="col-lg-8">
+
+            <div class="room-header mb-4">
+
+                <h1>Phòng @Model.MaPhong - @(Model.LOAIPHONG != null ? Model.LOAIPHONG.TenLP : "Luxury Room")</h1>
+
+                <p class="text-muted"><i class="fa fa-map-marker-alt text-danger me-2"></i>159 Thùy Vân, Vũng Tàu (View Biển)</p>
+
+            </div>
+
+
+
+            <h4 class="fw-bold mb-3">Mô tả phòng</h4>
+
+            <p class="desc-text">
+
+                @(Model.ChiTietPhong != null ? Model.ChiTietPhong.MoTaChiTiet : Model.GhiChu ?? "Chưa có mô tả chi tiết cho phòng này. Vui lòng liên hệ lễ tân để biết thêm thông tin.")
+
+            </p>
+
+
+
+            <h4 class="fw-bold mt-5 mb-3">Tiện ích</h4>
+
+            <div class="facility-box">
+            </div>
+
+            <h4 class="fw-bold mt-5 mb-3">
+                <i class="fas fa-concierge-bell text-warning me-2"></i>Dịch vụ đi kèm
+            </h4>
+
+            <div class="service-container p-3 bg-white rounded shadow-sm border">
+                @if (ViewBag.DichVuDiKem != null)
+                {
+                    var services = ViewBag.DichVuDiKem as List<QLKS.Models.DICHVU>;
+
+                    if (services.Count > 0)
+                    {
+                        <div class="row g-3">
+                            @foreach (var dv in services)
+                            {
+                                <div class="col-md-6">
+                                    <div class="d-flex align-items-center p-2 border rounded bg-light">
+                                        <div class="me-3 text-success fs-4 ps-2">
+                                            @if (dv.TenDV.Contains("Ăn sáng"))
+                                            {<i class="fas fa-utensils"></i> }
+                                            else if (dv.TenDV.Contains("xe") || dv.TenDV.Contains("đón"))
+                                            { <i class="fas fa-car"></i> }
+                                            else if (dv.TenDV.Contains("Spa"))
+                                            { <i class="fas fa-spa"></i> }
+                                            else
+                                            { <i class="fas fa-check-circle"></i>}
+                                        </div>
+
+                                        <div class="flex-grow-1">
+                                            <strong class="d-block text-dark">@dv.TenDV</strong>
+
+                                            @if (dv.GiaDV == 0 || dv.GiaDV == null)
+                                            {
+                                                <span class="badge bg-success">Miễn phí</span>
+                                            }
+                                            else
+                                            {
+                                                <small class="text-muted">
+                                                    <span class="text-danger fw-bold">@string.Format("{0:N0} đ", dv.GiaDV)</span> / @dv.DonVi
+                                                </small>
+                                            }
+                                        </div>
+                                    </div>
+                                </div>
+                            }
+                        </div>
+                    }
+                    else
+                    {
+                        <p class="text-muted fst-italic mb-0">Hạng phòng này chỉ bao gồm các tiện ích cơ bản.</p>
+                    }
+                }
+            </div>
+
+
+
+            <div class="review-section shadow-sm">
+
+                <div class="d-flex justify-content-between align-items-center mb-4">
+
+                    <h4 class="fw-bold m-0">Đánh giá (4.8 <i class="fa fa-star text-warning"></i>)</h4>
+
+                    <a href="#" class="text-primary text-decoration-none">Xem tất cả</a>
+
+                </div>
+
+
+
+                <div class="user-review">
+
+                    <img src="https://i.pravatar.cc/150?img=32" class="user-avatar" alt="User">
+
+                    <div>
+
+                        <div class="d-flex align-items-center gap-2">
+
+                            <h6 class="fw-bold m-0">Atiba Valerie</h6>
+
+                            <span class="rating-badge">5 <i class="fa fa-star" style="font-size:10px"></i></span>
+
+                            <small class="text-muted ms-2">May 4, 2023</small>
+
+                        </div>
+
+                        <p class="text-muted mt-2 mb-0" style="font-size:14px">Phòng ốc rất ấn tượng, sạch sẽ và sang trọng. Chắc chắn tôi sẽ quay lại!</p>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="user-review border-0 pb-0">
+
+                    <img src="https://i.pravatar.cc/150?img=12" class="user-avatar" alt="User">
+
+                    <div>
+
+                        <div class="d-flex align-items-center gap-2">
+
+                            <h6 class="fw-bold m-0">Davidson Jr</h6>
+
+                            <span class="rating-badge">5 <i class="fa fa-star" style="font-size:10px"></i></span>
+
+                            <small class="text-muted ms-2">Feb 17, 2023</small>
+
+                        </div>
+
+                        <p class="text-muted mt-2 mb-0" style="font-size:14px">Tôi thường không hay đánh giá nhưng dịch vụ ở đây quá tuyệt vời.</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="col-lg-4">
+
+            <div class="booking-sidebar">
+
+                <h5 class="text-muted mb-1">Giá mỗi đêm</h5>
+
+                <div class="d-flex align-items-end gap-2 mb-4">
+
+                    <span class="price-tag">@string.Format("{0:N0} VNĐ", Model.Gia)</span>
+
+                    <span class="text-muted text-decoration-line-through small">@string.Format("{0:N0} VNĐ", Model.Gia * 1.2m)</span>
+
+                </div>
+
+
+                <div class="text-center">
+
+                    <a class="btn btn-book-now" href="@Url.Action("DatPhong", "Home", new { maPhong = Model.MaPhong })">Đặt phòng ngay</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

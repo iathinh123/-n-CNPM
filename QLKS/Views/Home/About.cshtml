@@ -1,0 +1,108 @@
+﻿@{
+    ViewBag.Title = "Giới thiệu";
+    Layout = "~/Views/Shared/_LayoutPage.cshtml";
+}
+
+<style>
+    /* CSS cho trang About */
+    .about-us {
+        background-color: #fff;
+        padding: 40px 0;
+        font-family: Arial, sans-serif;
+        color: #333;
+        line-height: 1.6;
+    }
+
+        .about-us .container {
+            width: 80%;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .about-us h2 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+        }
+
+        .about-us .intro {
+            font-size: 1.1rem;
+            margin-bottom: 30px;
+            line-height: 1.8;
+        }
+
+    .about-content {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        margin-top: 40px;
+    }
+
+        .about-content .about-image img {
+            width: 100%;
+            max-width: 500px;
+            border-radius: 10px;
+        }
+
+        .about-content .about-description {
+            flex: 1;
+            margin-left: 30px;
+            text-align: left;
+        }
+
+            .about-content .about-description h3 {
+                font-size: 1.8rem;
+                margin-bottom: 15px;
+            }
+
+            .about-content .about-description p {
+                font-size: 1.1rem;
+                margin-bottom: 20px;
+                line-height: 1.6;
+            }
+</style>
+
+<section class="about-us">
+    <div class="container">
+        <h2>Chào mừng đến với Khách sạn The Imperial</h2>
+        <p class="intro">
+            Tọa lạc tại trung tâm thành phố, The Imperial Hotel mang đến không gian nghỉ dưỡng sang trọng cùng dịch vụ đẳng cấp.
+            Sự kết hợp hoàn hảo giữa tiện nghi hiện đại và nét thanh lịch cổ điển hứa hẹn mang lại cho quý khách một kỳ nghỉ khó quên.
+        </p>
+
+        <div class="about-content">
+            <div class="about-image">
+                <img src="~/Content/HinhAnh/image1.jpg" alt="Khách sạn The Imperial">
+            </div>
+            <div class="about-description">
+                <h3>Về Chúng Tôi</h3>
+                <p>
+                    Kể từ khi mở cửa vào năm 1995, The Imperial Hotel đã trở thành biểu tượng của sự sang trọng và tinh tế.
+                    Quý khách sẽ được tận hưởng các tiện ích đẳng cấp, bao gồm nhà hàng 5 sao, spa hiện đại,
+                    cùng hệ thống phòng nghỉ rộng rãi, tiện nghi được thiết kế nhằm mang lại sự thư giãn tuyệt đối.
+                </p>
+                <p>
+                    Dù quý khách đến đây vì công việc hay nghỉ dưỡng, chúng tôi cam kết mang lại trải nghiệm vượt trên cả sự mong đợi.
+                </p>
+            </div>
+        </div>
+
+        <div class="about-content">
+            <div class="about-description">
+                <h3>Trải Nghiệm</h3>
+                <p>
+                    Tận hưởng sự đãi ngộ phong cách hoàng gia trong từng khoảnh khắc, từ những không gian chung được trang hoàng lộng lẫy,
+                    phòng nghỉ sang trọng đầy đủ tiện nghi, hệ thống 4 nhà hàng cao cấp,
+                    đến đặc quyền sử dụng miễn phí Beach Club riêng tư đẹp nhất Vũng Tàu cùng nhiều tiện ích khác.
+                </p>
+                <p>
+                    Sở hữu hệ thống phòng họp thanh lịch, đại sảnh đường lộng lẫy, những khu vườn được chăm chút tỉ mỉ và bãi biển riêng duy nhất tại Vũng Tàu,
+                    The IMPERIAL Hotel là địa điểm lý tưởng cho những sự kiện đáng nhớ: từ các cuộc họp kín, những buổi gặp gỡ thân mật
+                    cho đến các yến tiệc hoành tráng và những lễ cưới đẹp như cổ tích.
+                </p>
+            </div>
+            <div class="about-image">
+                <img src="~/Content/HinhAnh/pool.jpg" alt="Hồ bơi The Imperial">
+            </div>
+        </div>
+    </div>
+</section>

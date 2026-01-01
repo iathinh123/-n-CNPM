@@ -1,0 +1,132 @@
+﻿@{
+    ViewBag.Title = "Xác Nhận Mã OTP";
+    Layout = "~/Views/Shared/_LayoutPage.cshtml";
+}
+
+<style>
+    .account-page-bg {
+        background-image: url('/Content/Images/hotel-bg.jpg');
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        min-height: 80vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+    }
+
+    .overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background-color: rgba(0, 0, 0, 0.5);
+        z-index: 1;
+    }
+
+    .login-container {
+        position: relative;
+        z-index: 2;
+        width: 100%;
+        max-width: 450px;
+        padding: 40px;
+        background: rgba(255, 255, 255, 0.98);
+        border-radius: 5px;
+        box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+        text-align: center;
+    }
+
+    .login-title {
+        font-family: "Times New Roman", serif;
+        font-size: 30px;
+        font-weight: bold;
+        color: #2c3e50;
+        margin-bottom: 5px;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+    }
+
+    .login-subtitle {
+        color: #7f8c8d;
+        font-size: 14px;
+        margin-bottom: 25px;
+    }
+
+    .otp-input {
+        text-align: center;
+        font-size: 24px;
+        letter-spacing: 8px;
+        font-weight: bold;
+        color: #007bff;
+        border: 2px solid #e0e0e0;
+        height: 55px;
+        border-radius: 8px;
+    }
+
+        .otp-input:focus {
+            border-color: #007bff;
+            box-shadow: 0 0 10px rgba(0, 123, 255, 0.2);
+        }
+
+    .alert-custom {
+        border-radius: 8px;
+        font-size: 14px;
+        text-align: left;
+    }
+
+    .btn-verify {
+        width: 100%;
+        background-color: #007bff;
+        color: white;
+        padding: 12px;
+        font-weight: bold;
+        text-transform: uppercase;
+        border: none;
+        border-radius: 30px;
+        margin-top: 20px;
+        transition: all 0.3s;
+    }
+
+        .btn-verify:hover {
+            background-color: #0056b3;
+            transform: translateY(-2px);
+        }
+</style>
+
+<div class="account-page-bg">
+    <div class="overlay"></div>
+
+    <div class="login-container">
+        <h2 class="login-title">The Imperial</h2>
+        @if (TempData["ThongBao"] != null)
+        {
+            <div class="alert alert-success alert-custom">
+                <i class="fa fa-check-circle"></i> @TempData["ThongBao"]
+            </div>
+        }
+
+
+        <form method="post" action="/Home/NhapMaXacNhan">
+            <div class="mb-3 text-start">
+                <label class="form-label fw-bold text-uppercase" style="font-size: 12px; color: #555;">Nhập mã xác nhận</label>
+                <input type="text"
+                       class="form-control otp-input"
+                       name="code"
+                       placeholder="------"
+                       maxlength="6"
+                       autocomplete="off"
+                       required />
+            </div>
+
+            <button class="btn btn-verify" type="submit">Xác nhận</button>
+        </form>
+
+        <div class="mt-4">
+            <a href="/Home/QuenMatKhau" style="color: #666; font-size: 13px; text-decoration: none;">
+                Chưa nhận được mã? <span style="color: #007bff; font-weight: bold;">Gửi lại</span>
+            </a>
+        </div>
+    </div>
+</div>

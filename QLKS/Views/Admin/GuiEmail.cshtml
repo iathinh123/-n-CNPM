@@ -1,0 +1,49 @@
+﻿@{
+    ViewBag.Title = "Gửi Email Khách Hàng";
+    Layout = "~/Views/Shared/_LayoutPageAdmin.cshtml";
+}
+
+<div class="card shadow mb-4" style="max-width: 800px; margin: 0 auto;">
+    <div class="card-header py-3 bg-primary text-white">
+        <h6 class="m-0 font-weight-bold"><i class="fas fa-paper-plane me-2"></i>SOẠN EMAIL GỬI KHÁCH HÀNG</h6>
+    </div>
+    <div class="card-body">
+
+        @if (ViewBag.Loi != null)
+        {
+            <div class="alert alert-danger">
+                <i class="fas fa-exclamation-triangle me-2"></i>@ViewBag.Loi
+            </div>
+        }
+
+        @using (Html.BeginForm("GuiEmail", "Admin", FormMethod.Post))
+        {
+            <div class="mb-3">
+                <label class="fw-bold">Người nhận:</label>
+                <input type="email" name="emailNhan" class="form-control bg-light"
+                       value="@ViewBag.EmailNhan" readonly />
+            </div>
+
+            <div class="mb-3">
+                <label class="fw-bold">Tiêu đề email (*):</label>
+                <input type="text" name="tieuDe" class="form-control" required
+                       placeholder="Ví dụ: Thư cảm ơn / Thông báo khuyến mãi..." />
+            </div>
+
+            <div class="mb-3">
+                <label class="fw-bold">Nội dung (*):</label>
+                <textarea name="noiDung" class="form-control" rows="8" required
+                          placeholder="Nhập nội dung thư tại đây..."></textarea>
+            </div>
+
+            <div class="text-center mt-4">
+                <a href="@Url.Action("DanhSachNewsletter", "Admin")" class="btn btn-secondary me-2">
+                    <i class="fas fa-arrow-left"></i> Quay lại
+                </a>
+                <button type="submit" class="btn btn-success fw-bold px-4">
+                    <i class="fas fa-paper-plane me-2"></i> GỬI NGAY
+                </button>
+            </div>
+        }
+    </div>
+</div>

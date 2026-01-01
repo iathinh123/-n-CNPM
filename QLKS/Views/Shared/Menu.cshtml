@@ -1,0 +1,601 @@
+﻿@using QLKS.Helpers
+@using QLKS.Resources
+@model IEnumerable<QLKS.Models.PHONG>
+@{
+    ViewBag.Title = "Index";
+    Layout = "~/Views/Shared/_LayoutPage.cshtml";
+}
+
+<!-- Bootstrap 5 CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Inter Font -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8f9fa;
+        }
+
+        /* Top Bar */
+        .top-bar {
+            background-color: #0d2b4e;
+            color: white;
+            font-size: 0.875rem;
+        }
+
+        .top-bar .icon {
+            width: 16px;
+            opacity: 0.8;
+        }
+
+        /* Header */
+        .navbar-brand {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #212529 !important;
+        }
+
+        .navbar-nav .nav-link {
+            font-weight: 500;
+            color: #495057 !important;
+        }
+
+        .navbar-nav .nav-link:hover {
+            color: #0d6efd !important;
+        }
+
+        .btn-book {
+            background-color: #000;
+            border-color: #000;
+            color: white;
+            font-weight: 600;
+            padding: 6px 20px;
+            border-radius: 50px;
+        }
+
+        .btn-book:hover {
+            background-color: #333;
+            border-color: #333;
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            height: 80vh;
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-image: url('@Url.Content("~/Content/hinhanh/the-imperial-hotel-resort.jpg")');
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+            z-index: 0;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+
+        @@media (min-width: 768px) {
+            .hero h1 {
+                font-size: 4rem;
+            }
+        }
+
+        .btn-explore {
+            background-color: #0d6efd;
+            border-color: #0d6efd;
+            color: white;
+            font-weight: 600;
+            padding: 10px 24px;
+            border-radius: 50px;
+            margin-right: 12px;
+        }
+
+        .btn-watch {
+            background-color: transparent;
+            border: 2px solid white;
+            color: white;
+            font-weight: 600;
+            padding: 10px 24px;
+            border-radius: 50px;
+        }
+
+        /* Welcome Section — SỬA LẠI THEO MẪU */
+        .welcome-container {
+            position: relative;
+            height: 400px;
+            overflow: hidden;
+        }
+
+        .welcome-left-img,
+        .welcome-right-img {
+            position: absolute;
+            top: 0;
+            width: 50%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .welcome-left-img {
+            left: 0;
+        }
+
+        .welcome-right-img {
+            right: 0;
+        }
+
+        .welcome-content {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: white;
+            padding: 30px 40px;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+            text-align: center;
+            max-width: 500px;
+            z-index: 1;
+        }
+
+        .welcome-content h2 {
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+
+        .welcome-content p {
+            font-size: 0.9rem;
+            color: #6c757d;
+            margin-bottom: 20px;
+        }
+
+        .btn-read-more {
+            background-color: #0d6efd;
+            border-color: #0d6efd;
+            color: white;
+            font-weight: 600;
+            padding: 10px 24px;
+            border-radius: 50px;
+        }
+
+        /* Choose Your Room Section */
+        .section-title {
+            font-size: 2.5rem;
+            font-weight: 700;
+            text-align: center;
+            margin-bottom: 15px;
+            color: #212529;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            color: #6c757d;
+            margin-bottom: 50px;
+        }
+
+        .room-card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: all 0.3s ease;
+            height: 100%;
+        }
+
+        .room-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+
+        .room-img {
+            height: 250px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .room-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .room-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.2);
+        }
+
+        .room-info {
+            padding: 20px;
+        }
+
+        .room-title {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: #212529;
+            margin-bottom: 10px;
+        }
+
+        .room-price {
+            font-weight: 600;
+            color: #0d6efd;
+            font-size: 1rem;
+            margin-bottom: 10px;
+        }
+
+        .room-desc {
+            font-size: 0.875rem;
+            color: #6c757d;
+            margin-bottom: 20px;
+        }
+
+        .btn-room {
+            background-color: #0d6efd;
+            border-color: #0d6efd;
+            color: white;
+            font-weight: 600;
+            padding: 10px 24px;
+            border-radius: 50px;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1) !important;
+            transition: all 0.3s ease;
+        }
+</style>
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container px-4 position-relative z-1">
+            <h1 class="mb-4">Experience Luxury & Tranquility</h1>
+            <p class="mb-5 fs-5 opacity-90">
+                Discover a serene getaway where luxury meets nature, and every moment is crafted for your ultimate relaxation.
+            </p>
+            <div>
+                <button class="btn btn-explore">EXPLORE ROOMS</button>
+                <button type="button" class="btn btn-watch" data-bs-toggle="modal" data-bs-target="#videoModal">
+                    WATCH NOW
+                </button>
+            </div>
+        </div>
+    </section>
+    <!-- Welcome Section — GIỐNG MẪU BẠN GỬI -->
+    <section class="py-5 bg-white">
+        <div class="container">
+            <div class="welcome-container">
+                <!-- Ảnh trái -->
+                <img src="@Url.Content("~/Content/hinhanh/Welcom_1.png")" class="welcome-left-img" alt="Modern Hotel Left">
+                <!-- Ảnh phải -->
+                <img src="@Url.Content("~/Content/hinhanh/Welcome_5.png")" class="welcome-right-img" alt="Modern Hotel Right">
+                <!-- Nội dung giữa -->
+                <div class="welcome-content">
+                    <p class="text-uppercase fw-bold text-muted mb-2">WELCOME</p>
+                    <h2 class="fs-1 fw-bold">Modern Hotel</h2>
+                    <p class="mt-3">
+                        Welcome to Modern Hotel, where comfort meets elegance. Nestled in the heart of the city, we offer a truly unique experience for both business and leisure travelers. With our stylish and contemporary design, impeccable service, and state-of-the-art facilities, we promise a memorable stay that exceeds your expectations.
+                    </p>
+                    <a href="/Home/GioiThieu" class="btn btn-read-more mt-3">READ MORE</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Choose Your Room Section — GIỐNG MẪU BẠN GỬI -->
+    <section class="py-5 bg-white">
+        <div class="container">
+            <h2 class="section-title">Choose Your Room</h2>
+            <p class="section-subtitle">Discover our premium accommodations designed for comfort and elegance.</p>
+
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="room-card">
+                        <div class="room-img">
+                            <img src="@Url.Content("~/Content/hinhanh/Welcome_2png.png")" alt="Family Suite">
+                            <div class="room-overlay"></div>
+                        </div>
+                        <div class="room-info">
+                            <h5 class="room-title">Family Suite</h5>
+                            <p class="room-desc">80m² / 6 Guests / 4 Beds / 2 Bathrooms</p>
+
+                            <a href="@Url.Action("DanhSachPhong", "Home", new { id = "LP003" })" class="btn btn-primary rounded-pill px-4">
+                                READ MORE
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="room-card">
+                        <div class="room-img">
+                            <img src="@Url.Content("~/Content/hinhanh/Welcome_3.png")" alt="Junior Suite">
+                            <div class="room-overlay"></div>
+                        </div>
+                        <div class="room-info">
+                            <h5 class="room-title">Junior Suite</h5>
+                            <p class="room-desc">50m² / 2 Guests / 1 Bed / 1 Bathroom</p>
+
+                            <a href="@Url.Action("DanhSachPhong", "Home", new { id = "LP002" })" class="btn btn-primary rounded-pill px-4">
+                                READ MORE
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="room-card">
+                        <div class="room-img">
+                            <img src="@Url.Content("~/Content/hinhanh/Welcome_4.png")" alt="Deluxe Double Room">
+                            <div class="room-overlay"></div>
+                        </div>
+                        <div class="room-info">
+                            <h5 class="room-title">Deluxe Double Room</h5>
+                            <p class="room-desc">35m² / 2 Guests / 1 Bed / 1 Bathroom</p>
+
+                            <a href="@Url.Action("DanhSachPhong", "Home", new { id = "LP004" })" class="btn btn-primary rounded-pill px-4">
+                                READ MORE
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== BRING YOU THE BEST EXPERIENCE SECTION ===== -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <!-- Tiêu đề -->
+            <div class="text-center mb-5">
+                <p class="text-uppercase fw-bold text-muted">SERVICES</p>
+                <h2 class="fs-1 fw-bold text-dark">Bring You The Best Experience</h2>
+            </div>
+
+            <!-- Grid 3 cột -->
+            <div class="row g-4">
+                <!-- Service 1: Dine & Drink -->
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden position-relative">
+                        <img src="@Url.Content("~/Content/hinhanh/a3.png")" class="card-img-top" alt="Dine & Drink">
+                        <div class="card-body p-4">
+                            <h5 class="card-title fw-bold text-dark">Dine & Drink</h5>
+                            <h6 class="card-subtitle mb-2 text-primary">5 Star Michelin</h6>
+                            <p class="card-text text-muted mb-3">
+                                Indulge in world-class dining at our 5 Star Michelin restaurant, where every meal is a celebration of fine flavors and exquisite craftsmanship. Our expert chefs use the finest ingredients, carefully prepared to create unforgettable dishes that will tantalize your taste buds.
+                            </p>
+                            <p class="text-muted mb-3">Open Daily: 7:00pm - 11:00 pm</p>
+                            <a href="/Home/DichVu_NhaHang" class="btn btn-outline-primary rounded-pill px-4">DINING WITH US</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 2: Massage Revival -->
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden position-relative">
+                        <img src="@Url.Content("~/Content/hinhanh/massage-package.jpg")" class="card-img-top" alt="Massage Revival">
+                        <div class="card-body p-4">
+                            <h5 class="card-title fw-bold text-dark">Massage Revival</h5>
+                            <p class="card-text text-muted mb-3">
+                                Rejuvenate your body and soul with our signature spa treatments designed to soothe, relax, and restore. Immerse yourself in a serene ambiance where every detail is tailored to enhance your well-being. Our expert therapists use a blend of techniques and luxurious products to deliver an unforgettable experience, leaving you feeling refreshed and revitalized.
+                            </p>
+                            <a href="/Home/DichVu_Spa" class="btn btn-outline-primary rounded-pill px-4">LEARN MORE</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 3: Fitness Room -->
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden position-relative">
+                        <img src="@Url.Content("~/Content/hinhanh/Gym.png")" class="card-img-top" alt="Fitness Room">
+                        <div class="card-body p-4">
+                            <h5 class="card-title fw-bold text-dark">Fitness Room</h5>
+                            <p class="card-text text-muted mb-3">
+                                Stay active with state-of-the-art gym equipment and personal training sessions.
+                            </p>
+                            <a href="/Home/DichVu_Gym" class="btn btn-outline-primary rounded-pill px-4">LEARN MORE</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== HAPPY CUSTOMERS SECTION ===== -->
+    <section class="py-5 bg-white">
+        <div class="container">
+            <!-- Tiêu đề -->
+            <div class="text-center mb-5">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="#0d6efd" class="mb-3" viewBox="0 0 16 16">
+                    <path d="M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0zm0 14a6 6 0 1 0 0-12 6 6 0 0 0 0 12z" />
+                    <path d="M7.5 4a.5.5 0 0 1 .5.5v6a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1-.5-.5V4.5a.5.5 0 0 1 .5-.5h2zm4 0a.5.5 0 0 1 .5.5v6a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1-.5-.5V4.5a.5.5 0 0 1 .5-.5h2z" />
+                </svg>
+                <h2 class="fs-1 fw-bold text-dark">Happy Customers</h2>
+            </div>
+
+            <!-- Slider -->
+            <div id="customerCarousel" class="carousel slide" data-bs-ride="carousel">
+                <!-- Indicators -->
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#customerCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#customerCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#customerCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                </div>
+
+                <!-- Slides -->
+                <div class="carousel-inner">
+                    <!-- Slide 1 -->
+                    <div class="carousel-item active">
+                        <div class="row justify-content-center">
+                            <div class="col-md-4">
+                                <div class="card border-0 shadow-sm rounded-4 p-4 text-center">
+                                    <div class="d-flex align-items-center mb-3">
+                                        <img src="@Url.Content("~/Content/Hinhanh/nguoi2.jpg")" class="rounded-circle me-3" width="60" height="60" alt="Kevin">
+                                        <div>
+                                            <h6 class="mb-0">Kevin</h6>
+                                            <small class="text-muted">CEO</small>
+                                        </div>
+                                    </div>
+                                    <blockquote class="blockquote mb-0">
+                                        <p>The experience at this hotel was beyond amazing! From the luxurious rooms to the exceptional service, every detail exceeded my expectations. I truly felt at home and was able to unwind completely. Highly recommend!</p>
+                                    </blockquote>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 2 -->
+                    <div class="carousel-item">
+                        <div class="row justify-content-center">
+                            <div class="col-md-4">
+                                <div class="card border-0 shadow-sm rounded-4 p-4 text-center">
+                                    <div class="d-flex align-items-center mb-3">
+                                        <img src="@Url.Content("~/Content/Hinhanh/nguoi1.jpg")" class="rounded-circle me-3" width="60" height="60" alt="Jenny">
+                                        <div>
+                                            <h6 class="mb-0">Jenny</h6>
+                                            <small class="text-muted">Designer</small>
+                                        </div>
+                                    </div>
+                                    <blockquote class="blockquote mb-0">
+                                        <p>My stay was nothing short of spectacular. The staff was incredibly attentive, the amenities were top-notch, and the ambiance was simply perfect for both relaxation and business. This is definitely my new go-to hotel whenever I'm in town.</p>
+                                    </blockquote>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 3 -->
+                    <div class="carousel-item">
+                        <div class="row justify-content-center">
+                            <div class="col-md-4">
+                                <div class="card border-0 shadow-sm rounded-4 p-4 text-center">
+                                    <div class="d-flex align-items-center mb-3">
+                                        <img src="@Url.Content("~/Content/Hinhanh/nguoi3.jpg")" class="rounded-circle me-3" width="60" height="60" alt="Ryan">
+                                        <div>
+                                            <h6 class="mb-0">Ryan</h6>
+                                            <small class="text-muted">Supporter</small>
+                                        </div>
+                                    </div>
+                                    <blockquote class="blockquote mb-0">
+                                        <p>The service was impeccable, and the facilities were absolutely perfect for my business trip. I especially appreciated the quiet, comfortable rooms that allowed me to rest after long meetings. Highly recommend it for both business and leisure!</p>
+                                    </blockquote>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Controls -->
+                <button class="carousel-control-prev" type="button" data-bs-target="#customerCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#customerCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Login Modal -->
+    <div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="loginModalLabel">Đăng nhập</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    @using (Html.BeginForm("DangNhap", "Home", FormMethod.Post))
+                    {
+                        @Html.AntiForgeryToken()
+
+                        <div class="mb-3">
+                            <label for="txtName" class="form-label">Tên đăng nhập / Email</label>
+                            <input type="text" name="txtName" class="form-control" id="txtName" required />
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="txtPass" class="form-label">Mật khẩu</label>
+                            <input type="password" name="txtPass" class="form-control" id="txtPass" required />
+                        </div>
+
+                        <div class="mb-3 text-end">
+                            <a href="@Url.Action("QuenMatKhau", "Home")" class="text-decoration-none">Quên mật khẩu?</a>
+                        </div>
+
+                        <div class="d-grid">
+                            <button type="submit" class="btn btn-primary">Đăng nhập</button>
+                        </div>
+
+                        <div class="mt-3 text-center">
+                            <p>Chưa có tài khoản? <a href="@Url.Action("DangKy", "Home")" class="text-decoration-none">Đăng ký ngay</a></p>
+                        </div>
+
+                        if (ViewBag.ThongBao != null)
+                        {
+                            <div class="alert alert-danger mt-3">
+                                @ViewBag.ThongBao
+                            </div>
+                        }
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="videoModal" tabindex="-1" aria-labelledby="videoModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content bg-transparent border-0">
+                <div class="modal-header border-0">
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-0">
+                    <div class="ratio ratio-16x9">
+                        <iframe id="hotelVideo"
+                                src="https://www.youtube.com/embed/5qrIKTQHU1c?rel=0"
+                                title="Review Imperial Hotel"
+                                allowfullscreen>
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        var myModalEl = document.getElementById('videoModal')
+        myModalEl.addEventListener('hidden.bs.modal', function (event) {
+            var iframe = document.getElementById('hotelVideo');
+            var url = iframe.getAttribute('src');
+            iframe.setAttribute('src', '');
+            iframe.setAttribute('src', url);
+        })
+    </script>
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

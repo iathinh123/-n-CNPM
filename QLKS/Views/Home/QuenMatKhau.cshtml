@@ -1,0 +1,126 @@
+﻿@{
+    ViewBag.Title = "Quên Mật Khẩu";
+    Layout = "~/Views/Shared/_LayoutPage.cshtml";
+}
+
+<style>
+    .account-page-bg {
+        background-image: url('/Content/Images/hotel-bg.jpg');
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        min-height: 80vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+    }
+
+    .overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background-color: rgba(0, 0, 0, 0.5);
+        z-index: 1;
+    }
+
+    .login-container {
+        position: relative;
+        z-index: 2;
+        width: 100%;
+        max-width: 450px;
+        padding: 40px;
+        background: rgba(255, 255, 255, 0.95);
+        border-radius: 5px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    }
+
+    .login-title {
+        font-family: "Times New Roman", serif;
+        font-size: 32px;
+        font-weight: bold;
+        color: #333;
+        margin-bottom: 10px;
+        text-align: center;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+    }
+
+    .login-subtitle {
+        text-align: center;
+        color: #666;
+        font-size: 14px;
+        margin-bottom: 30px;
+    }
+
+    .form-control {
+        border-radius: 0;
+        padding: 12px;
+        border: 1px solid #ccc;
+    }
+
+        .form-control:focus {
+            border-color: #007bff;
+            box-shadow: none;
+        }
+
+    .btn-submit {
+        border-radius: 30px;
+        padding: 12px;
+        font-weight: bold;
+        letter-spacing: 1px;
+        text-transform: uppercase;
+        width: 100%;
+        background-color: #007bff;
+        border: none;
+        color: white;
+        transition: all 0.3s;
+        margin-top: 10px;
+    }
+
+        .btn-submit:hover {
+            background-color: #0056b3;
+            transform: translateY(-2px);
+        }
+
+    .back-link {
+        color: #333;
+        text-decoration: none;
+        font-weight: 500;
+        transition: color 0.3s;
+    }
+
+        .back-link:hover {
+            color: #007bff;
+            text-decoration: underline;
+        }
+</style>
+
+<div class="account-page-bg">
+    <div class="overlay"></div> <div class="login-container">
+        <div class="login-title">The Imperial</div>
+        <p class="login-subtitle">Khôi phục mật khẩu tài khoản của bạn</p>
+
+        @if (ViewBag.ThongBao != null)
+        {
+            <div class="alert alert-danger text-center mb-4">@ViewBag.ThongBao</div>
+        }
+
+        <form method="post" action="/Home/QuenMatKhau">
+            <div class="mb-4 text-start">
+                <label class="form-label fw-bold text-uppercase" style="font-size: 12px; color: #555;">Tên đăng nhập</label>
+                <input type="text" class="form-control" name="txtName" placeholder="Nhập tên tài khoản..." required />
+            </div>
+
+            <button type="submit" class="btn btn-submit">Gửi mã xác nhận</button>
+        </form>
+
+        <div class="text-center mt-4">
+            <a href="/Home/DangNhap" class="back-link">
+                <i class="fa fa-arrow-left"></i> Quay lại Đăng nhập
+            </a>
+        </div>
+    </div>
+</div>

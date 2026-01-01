@@ -1,0 +1,157 @@
+﻿@model QLKS.Models.BookingSummaryViewModel
+@{
+    ViewBag.Title = "Xác nhận đặt phòng";
+    Layout = "~/Views/Shared/_LayoutPage.cshtml";
+
+    var listServices = ViewBag.ListDichVu as List<QLKS.Models.DICHVU>;
+    decimal tienDichVu = ViewBag.TienDichVu != null ? (decimal)ViewBag.TienDichVu : 0;
+
+    decimal tienPhong = Model.TongTien - tienDichVu;
+}
+
+<div class="container mt-4 mb-5" style="max-width: 700px;">
+
+    @if (TempData["Error"] != null)
+    {
+        <div class="alert alert-danger text-center shadow-sm mb-4">
+            <i class="fas fa-exclamation-triangle me-2"></i> @TempData["Error"]
+        </div>
+    }
+
+    <div class="card shadow border-0 rounded-4 overflow-hidden">
+        <div class="card-header bg-dark text-white text-center py-4">
+            <h4 class="mb-0 text-uppercase fw-bold ls-1">Xác nhận đặt phòng</h4>
+            <p class="mb-0 small opacity-75">Vui lòng kiểm tra kỹ thông tin trước khi thanh toán</p>
+        </div>
+
+        <div class="card-body p-4 p-md-5">
+            <h6 class="text-black fw-bold mb-3 text-uppercase small ls-1">Thông tin khách hàng</h6>
+            <div class="bg-light p-3 rounded-3 mb-4 border">
+                <div class="row mb-2">
+                    <div class="col-4 text-muted small">Họ tên:</div>
+                    <div class="col-8 fw-bold text-dark">@Model.HoTen</div>
+                </div>
+                <div class="row mb-2">
+                    <div class="col-4 text-muted small">Email:</div>
+                    <div class="col-8 text-dark">@Model.Gmail</div>
+                </div>
+                <div class="row">
+                    <div class="col-4 text-muted small">Số điện thoại:</div>
+                    <div class="col-8 text-dark">@Model.SDT</div>
+                </div>
+            </div>
+
+            <h6 class="text-black fw-bold mb-3 text-uppercase small ls-1">Thông tin lưu trú</h6>
+            <div class="d-flex align-items-center mb-4 p-2 border rounded-3">
+                <div class="flex-shrink-0">
+                    <img src="@Url.Content("~/Content/HinhAnh/Rooms/" + (Model.MaPhong ?? "").Trim() + ".jpg")"
+                         class="rounded shadow-sm"
+                         style="height: 80px; width: 100px; object-fit: cover;"
+                         onerror="this.src='https://via.placeholder.com/150?text=No+Image';" alt="Phòng @Model.MaPhong" />
+                </div>
+                <div class="flex-grow-1 ms-3">
+                    <h5 class="mb-1 fw-bold">Phòng @Model.MaPhong</h5>
+                    <div class="small text-muted mb-1">
+                        <i class="far fa-calendar-alt me-1"></i> @Model.NgayNhan.ToString("dd/MM/yyyy")
+                        <i class="fas fa-arrow-right mx-2 text-primary"></i>
+                        @Model.NgayTra.ToString("dd/MM/yyyy")
+                    </div>
+                    <span class="badge bg-info text-dark rounded-pill">@Model.SoDem đêm</span>
+                    <span class="badge bg-secondary text-white rounded-pill">@Model.SoPhong phòng</span>
+                </div>
+            </div>
+
+            <hr class="my-4 text-muted opacity-25" />
+
+            <h6 class="text-black fw-bold mb-3 text-uppercase small ls-1">Chi tiết thanh toán</h6>
+            <div class="table-responsive">
+                <table class="table table-borderless table-sm mb-0">
+                    <tr>
+                        <td class="text-muted">Giá phòng (@Model.SoDem đêm)</td>
+                        <td class="text-end fw-semibold">@string.Format("{0:N0} VNĐ", tienPhong)</td>
+                    </tr>
+
+                    @if (listServices != null && listServices.Any())
+                    {
+                        <tr>
+                            <td colspan="2" class="fw-bold text-success pt-3 border-top border-light">
+                                <i class="fas fa-plus-circle me-1"></i> Dịch vụ thêm:
+                            </td>
+                        </tr>
+                        foreach (var dv in listServices)
+                        {
+                            <tr>
+                                <td class="ps-3 text-muted small"><i class="fas fa-check me-1 small"></i> @dv.TenDV</td>
+                                <td class="text-end text-muted small">@string.Format("{0:N0} VNĐ", dv.GiaDV)</td>
+                            </tr>
+                        }
+                    }
+
+                    <tr class="border-top border-secondary mt-3">
+                        <td class="fw-bold fs-5 pt-3">TỔNG CỘNG</td>
+                        <td class="fw-bold fs-4 text-danger text-end pt-3">@Model.TongTien.ToString("N0") VNĐ</td>
+                    </tr>
+                    <tr>
+                        <td class="text-muted small fst-italic">Cần đặt cọc (30%):</td>
+                        <td class="text-end fw-bold text-success">@Model.DatCoc.ToString("N0") VNĐ</td>
+                    </tr>
+                    <tr>
+                        <td class="text-muted small fst-italic">Thanh toán còn lại tại khách sạn:</td>
+                        <td class="text-end fw-bold">@string.Format("{0:N0} VNĐ", Model.TongTien - Model.DatCoc)</td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+
+        <div class="card-footer bg-white border-0 pb-4 pt-0 px-4 px-md-5">
+            @using (Html.BeginForm("XacNhanThanhToan", "Home", FormMethod.Post))
+            {
+                @Html.AntiForgeryToken()
+
+                @Html.HiddenFor(m => m.MaDP)
+                @Html.HiddenFor(m => m.MaPhong)
+                @Html.HiddenFor(m => m.Gia)
+                @Html.Hidden("NgayNhan", Model.NgayNhan.ToString("yyyy-MM-dd HH:mm:ss"))
+                @Html.Hidden("NgayTra", Model.NgayTra.ToString("yyyy-MM-dd HH:mm:ss"))
+                @Html.HiddenFor(m => m.SoDem)
+                @Html.HiddenFor(m => m.SoPhong)
+                @Html.HiddenFor(m => m.HoTen)
+                @Html.HiddenFor(m => m.Gmail)
+                @Html.HiddenFor(m => m.SDT)
+                @Html.HiddenFor(m => m.CCCD)
+                @Html.HiddenFor(m => m.TongTien)
+                @Html.HiddenFor(m => m.DatCoc)
+                @Html.HiddenFor(m => m.PhuongThucThanhToan)
+
+                <button type="submit" class="btn btn-dark w-100 py-3 fw-bold text-uppercase shadow-sm rounded-pill transition-btn">
+                    <i class="fas fa-check-circle me-2"></i> Xác nhận & Thanh toán
+                </button>
+                <div class="text-center mt-3">
+                    <a href="@Url.Action("DatPhong", new { maPhong = Model.MaPhong })" class="text-muted small text-decoration-none hover-underline">
+                        <i class="fas fa-arrow-left me-1"></i> Quay lại sửa thông tin
+                    </a>
+                </div>
+            }
+        </div>
+    </div>
+</div>
+
+<style>
+    .ls-1 {
+        letter-spacing: 1px;
+    }
+
+    .hover-underline:hover {
+        text-decoration: underline !important;
+        color: #000 !important;
+    }
+
+    .transition-btn {
+        transition: all 0.3s ease;
+    }
+
+        .transition-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2) !important;
+        }
+</style>

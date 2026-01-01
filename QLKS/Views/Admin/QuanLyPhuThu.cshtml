@@ -1,0 +1,96 @@
+﻿@model List<QLKS.Models.CTPHUTHU>
+@{
+    ViewBag.Title = "Quản lý Phụ thu";
+    Layout = "~/Views/Shared/_LayoutPageAdmin.cshtml";
+    var listPT = ViewBag.ListPhuThu as SelectList;
+}
+
+<div class="card shadow mb-4">
+    <div class="card-header py-3 d-flex justify-content-between align-items-center">
+        <h6 class="m-0 font-weight-bold text-primary">
+            Phụ thu phát sinh - Đơn: @ViewBag.MaDP (@ViewBag.TenKhach - Phòng @ViewBag.Phong)
+        </h6>
+        <a href="@Url.Action("CheckOut", "Admin", new { id = ViewBag.MaDP })" class="btn btn-success btn-sm">
+            <i class="fas fa-arrow-right"></i> Đến trang Check-out
+        </a>
+    </div>
+
+    <div class="card-body">
+
+        <div class="row mb-4 p-3 bg-light rounded border">
+            <div class="col-md-12">
+                <h5 class="text-dark mb-3"><i class="fas fa-plus-circle"></i> Thêm khoản phụ thu mới</h5>
+                @using (Html.BeginForm("ThemPhuThu", "Admin", FormMethod.Post, new { @class = "row align-items-end" }))
+                {
+                    <input type="hidden" name="MaDP" value="@ViewBag.MaDP" />
+
+                    <div class="col-md-5">
+                        <label>Loại phụ thu:</label>
+                        @Html.DropDownList("MaPT", listPT, "--- Chọn loại phụ thu ---", new { @class = "form-control", required = "required" })
+                    </div>
+                    <div class="col-md-3">
+                        <label>Số lượng:</label>
+                        <input type="number" name="SoLuong" class="form-control" value="1" min="1" required />
+                    </div>
+                    <div class="col-md-4">
+                        <button type="submit" class="btn btn-primary w-100">
+                            <i class="fas fa-save"></i> Lưu lại
+                        </button>
+                    </div>
+                }
+            </div>
+        </div>
+
+        <h5 class="text-dark">Danh sách đã ghi nhận:</h5>
+        <div class="table-responsive">
+            <table class="table table-bordered table-hover">
+                <thead class="thead-dark">
+                    <tr>
+                        <th>Tên phụ thu</th>
+                        <th>Đơn giá</th>
+                        <th>Số lượng</th>
+                        <th>Thành tiền</th>
+                        <th>Thao tác</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @if (Model != null && Model.Count > 0)
+                    {
+                        decimal tongCong = 0;
+                        foreach (var item in Model)
+                        {
+                            var tenPT = item.PHUTHU != null ? item.PHUTHU.TenPT : item.MaPT;
+                            var gia = item.PHUTHU != null ? item.PHUTHU.GiaPT : 0;
+                            var thanhTien = gia * item.SoLuong;
+                            tongCong += (decimal)thanhTien;
+
+                            <tr>
+                                <td>@tenPT</td>
+                                <td>@string.Format("{0:N0}", gia)</td>
+                                <td>@item.SoLuong</td>
+                                <td class="text-danger font-weight-bold">@string.Format("{0:N0}", thanhTien)</td>
+                                <td>
+                                    <a href="@Url.Action("XoaPhuThu", "Admin", new { id = item.MaCTPT })"
+                                       class="btn btn-danger btn-sm"
+                                       onclick="return confirm('Bạn chắc chắn muốn xóa khoản này?');">
+                                        <i class="fas fa-trash"></i> Xóa
+                                    </a>
+                                </td>
+                            </tr>
+                        }
+                        <tr class="bg-warning text-dark font-weight-bold">
+                            <td colspan="3" class="text-right">TỔNG PHỤ THU:</td>
+                            <td colspan="2">@string.Format("{0:N0} VND", tongCong)</td>
+                        </tr>
+                    }
+                    else
+                    {
+                        <tr>
+                            <td colspan="5" class="text-center text-muted">Chưa có khoản phụ thu nào.</td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>

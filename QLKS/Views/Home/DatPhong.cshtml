@@ -1,0 +1,207 @@
+﻿@model QLKS.Models.BookingPhongs
+
+@{
+    ViewBag.Title = "Đặt phòng - " + Model.TenPhong;
+    Layout = "~/Views/Shared/_LayoutPage.cshtml";
+
+    var listDichVu = ViewBag.ListDichVu as List<QLKS.Models.DICHVU>;
+}
+
+<div class="container mt-4" style="max-width: 800px;">
+    <div class="card shadow-lg border-0 p-4">
+
+        <h3 class="mb-3 text-center text-uppercase fw-bold text-black">Thông Tin Đặt Phòng</h3>
+
+        <div class="alert alert-info d-flex justify-content-between align-items-center shadow-sm">
+            <div>
+                <h5 class="mb-1 fw-bold">Thông tin phòng</h5>
+                <p class="mb-0"><strong>Loại phòng:</strong> @Model.TenPhong</p>
+            </div>
+            <div class="text-end">
+                <span class="badge bg-white text-black fs-6 border border-black">
+                    @Model.Gia.ToString("N0") VNĐ <small class="text-muted text-decoration-none">/ đêm</small>
+                </span>
+            </div>
+        </div>
+
+        @using (Html.BeginForm("DatPhong", "Home", FormMethod.Post))
+        {
+            @Html.AntiForgeryToken()
+
+            @Html.HiddenFor(m => m.MaPhong)
+            @Html.HiddenFor(m => m.TenPhong)
+            @Html.HiddenFor(m => m.Gia)
+
+            <input type="hidden" id="SoDem" name="SoDem" value="0" />
+            <input type="hidden" id="TongTien" name="TongTien" value="0" />
+            <input type="hidden" id="TienDichVu" name="TienDichVu" value="0" />
+            <input type="hidden" id="DatCoc" name="DatCoc" value="0" />
+
+            <div class="row">
+                <div class="col-md-6 mb-3">
+                    <label class="form-label fw-bold">Ngày nhận phòng:</label>
+                    @Html.TextBoxFor(m => m.NgayNhan, "{0:yyyy-MM-dd}",
+                        new { @class = "form-control", type = "date", id = "ngayNhan" })
+                </div>
+
+                <div class="col-md-6 mb-3">
+                    <label class="form-label fw-bold">Ngày trả phòng:</label>
+                    @Html.TextBoxFor(m => m.NgayTra, "{0:yyyy-MM-dd}",
+                        new { @class = "form-control", type = "date", id = "ngayTra" })
+                </div>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label fw-bold">Số lượng phòng:</label>
+                @Html.TextBoxFor(m => m.SoLuongPhong,
+                    new { @class = "form-control", type = "number", min = "1", value = "1", id = "soLuong" })
+            </div>
+
+            <div class="card mb-4 shadow-sm border-0">
+                <div class="card-header bg-light fw-bold text-dark border-bottom">
+                    <i class="fas fa-concierge-bell me-2 text-warning"></i> Dịch vụ bổ sung (Tùy chọn)
+                </div>
+                <div class="card-body bg-light bg-opacity-25">
+                    @if (listDichVu != null && listDichVu.Any())
+                    {
+                        foreach (var dv in listDichVu)
+                        {
+                            <div class="form-check d-flex justify-content-between align-items-center mb-2 border-bottom pb-2">
+                                <div>
+                                    <input class="form-check-input chk-dichvu" type="checkbox"
+                                           name="DichVuDaChon"
+                                           value="@dv.MaDV"
+                                           id="dv_@dv.MaDV"
+                                           data-price="@dv.GiaDV">
+                                    <label class="form-check-label ms-2" for="dv_@dv.MaDV" style="cursor:pointer">
+                                        @dv.TenDV
+                                    </label>
+                                </div>
+                                <span class="fw-bold text-success">
+                                    +@string.Format("{0:N0}", dv.GiaDV) VNĐ <small class="text-muted fw-normal">/ @dv.DonVi</small>
+                                </span>
+                            </div>
+                        }
+                    }
+                    else
+                    {
+                        <p class="text-muted small mb-0 fst-italic">Không có dịch vụ bổ sung nào.</p>
+                    }
+                </div>
+            </div>
+
+            <hr class="text-muted" />
+
+            <div class="bg-light p-3 rounded border shadow-sm">
+                <div class="d-flex justify-content-between mb-2">
+                    <span>Thời gian lưu trú:</span>
+                    <strong id="soDemText">-</strong>
+                </div>
+                <div class="d-flex justify-content-between mb-2">
+                    <span>Tổng tiền phòng:</span>
+                    <span id="tienPhongText">0 VNĐ</span>
+                </div>
+                <div class="d-flex justify-content-between mb-2">
+                    <span>Tổng tiền dịch vụ:</span>
+                    <span id="tienDichVuText" class="text-black fw-bold">0 VNĐ</span>
+                </div>
+                <hr class="my-2 border-secondary">
+                <div class="d-flex justify-content-between mb-2 fs-5">
+                    <strong class="text-uppercase">Tổng thanh toán:</strong>
+                    <strong id="tongTienText" class="text-danger">0 VNĐ</strong>
+                </div>
+                <div class="d-flex justify-content-between text-muted small fst-italic">
+                    <span>Cần đặt cọc trước (30%):</span>
+                    <span id="datCocText" class="fw-bold text-success">0 VNĐ</span>
+                </div>
+            </div>
+
+            <button type="submit" class="btn btn-dark mt-4 w-100 py-3 fw-bold text-uppercase shadow transition-btn">
+                Tiếp tục <i class="fas fa-arrow-right ms-2"></i>
+            </button>
+        }
+    </div>
+</div>
+
+<script>
+    function updatePrice() {
+        let nhanStr = document.getElementById("ngayNhan").value;
+        let traStr = document.getElementById("ngayTra").value;
+        let soPhong = parseInt(document.getElementById("soLuong").value) || 1;
+        let giaPhongPerNight = @Html.Raw(Json.Encode(Model.Gia));
+        if (!nhanStr || !traStr) {
+            resetHienThi();
+            return;
+        }
+
+        let nhan = new Date(nhanStr);
+        let tra = new Date(traStr);
+
+        if (tra <= nhan) {
+            resetHienThi();
+            return;
+        }
+
+        let diffTime = Math.abs(tra - nhan);
+        let soDem = Math.ceil(diffTime / (1000 * 60 * 60 * 24));
+        if(soDem <= 0) soDem = 1;
+
+        let tongTienPhong = soDem * giaPhongPerNight * soPhong;
+
+        let tongTienDichVu = 0;
+        let checkboxes = document.querySelectorAll('.chk-dichvu');
+        checkboxes.forEach(function (chk) {
+            if (chk.checked) {
+                let price = parseFloat(chk.getAttribute('data-price'));
+                tongTienDichVu += price;
+            }
+        });
+
+        let tongCong = tongTienPhong + tongTienDichVu;
+        let datCoc = tongCong * 0.3;
+
+        document.getElementById("soDemText").innerText = soDem + " đêm";
+        document.getElementById("tienPhongText").innerText = formatCurrency(tongTienPhong);
+        document.getElementById("tienDichVuText").innerText = formatCurrency(tongTienDichVu);
+        document.getElementById("tongTienText").innerText = formatCurrency(tongCong);
+        document.getElementById("datCocText").innerText = formatCurrency(datCoc);
+        document.getElementById("SoDem").value = soDem;
+        document.getElementById("TongTien").value = tongCong;
+        document.getElementById("TienDichVu").value = tongTienDichVu;
+        document.getElementById("DatCoc").value = datCoc;
+    }
+
+    function resetHienThi() {
+        document.getElementById("soDemText").innerText = "-";
+        document.getElementById("tongTienText").innerText = "0 VNĐ";
+        document.getElementById("tienPhongText").innerText = "0 VNĐ";
+        document.getElementById("tienDichVuText").innerText = "0 VNĐ";
+        document.getElementById("datCocText").innerText = "0 VNĐ";
+    }
+
+    function formatCurrency(number) {
+        return number.toLocaleString('vi-VN') + " VNĐ";
+    }
+
+    document.getElementById("ngayNhan").addEventListener("change", updatePrice);
+    document.getElementById("ngayTra").addEventListener("change", updatePrice);
+    document.getElementById("soLuong").addEventListener("input", updatePrice);
+
+    let serviceChecks = document.querySelectorAll('.chk-dichvu');
+    serviceChecks.forEach(chk => {
+        chk.addEventListener("change", updatePrice);
+    });
+
+    document.addEventListener("DOMContentLoaded", updatePrice);
+</script>
+
+<style>
+    .transition-btn {
+        transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+        .transition-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3) !important;
+        }
+</style>

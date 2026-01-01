@@ -1,0 +1,68 @@
+﻿@using QLKS.Controllers
+@model IEnumerable<QLKS.Models.BlogPost>
+
+@{
+    ViewBag.Title = "Tin tức";
+    Layout = "~/Views/Shared/_LayoutPage.cshtml";
+}
+
+<div class="container-fluid bg-light py-5 mb-5 text-center">
+    <h1 class="fw-bold">Tin Tức Mới Nhất</h1>
+    <p class="text-muted">Những câu chuyện, bí quyết du lịch và thông tin cập nhật từ The Imperial Hotel</p>
+</div>
+
+<div class="container">
+    <div class="row">
+        @foreach (var item in Model)
+        {
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow-sm border-0 blog-card">
+                    <div class="overflow-hidden">
+                        <img src="@item.ImageUrl" class="card-img-top zoom-img" alt="@item.Title" style="height: 220px; object-fit: cover;">
+                    </div>
+
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between text-muted small mb-2">
+                            <span><i class="far fa-calendar-alt me-1"></i> @item.Date.ToString("dd/MM/yyyy")</span>
+                            <span><i class="far fa-user me-1"></i> @item.Author</span>
+                        </div>
+
+                        <h5 class="card-title fw-bold">
+                            <a href="@Url.Action("BlogDetail", "Home", new { id = item.Id })" class="text-dark text-decoration-none">
+                                @item.Title
+                            </a>
+                        </h5>
+
+                        <p class="card-text text-muted">
+                            @item.Summary
+                        </p>
+                    </div>
+
+                    <div class="card-footer bg-white border-0 pb-3">
+                        <a href="@Url.Action("BlogDetail", "Home", new { id = item.Id })" class="btn btn-outline-dark btn-sm rounded-pill px-3">
+                            Xem chi tiết &rarr;
+                        </a>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+</div>
+
+<style>
+    .blog-card {
+        transition: transform 0.3s;
+    }
+
+        .blog-card:hover {
+            transform: translateY(-5px);
+        }
+
+    .zoom-img {
+        transition: transform 0.5s ease;
+    }
+
+    .blog-card:hover .zoom-img {
+        transform: scale(1.1);
+    }
+</style>

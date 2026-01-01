@@ -1,0 +1,29 @@
+﻿@model QLKS.Models.PHUTHU
+@{
+    ViewBag.Title = "Sửa Phụ thu";
+    Layout = "~/Views/Shared/_LayoutPageAdmin.cshtml";
+}
+
+<div class="card shadow" style="max-width: 500px; margin: auto;">
+    <div class="card-header">
+        <h5 class="m-0 font-weight-bold text-primary">Cập nhật Phụ thu: @Model.MaPT</h5>
+    </div>
+    <div class="card-body">
+        @using (Html.BeginForm("SuaPhuThuList", "Admin", FormMethod.Post))
+        {
+            @Html.HiddenFor(m => m.MaPT)
+
+            <div class="mb-3">
+                <label>Tên loại phụ thu:</label>
+                @Html.TextBoxFor(m => m.TenPT, new { @class = "form-control", required = "required" })
+            </div>
+            <div class="mb-3">
+                <label>Đơn giá (VNĐ):</label>
+                @Html.TextBoxFor(m => m.GiaPT, new { @class = "form-control", type = "number", required = "required" })
+            </div>
+
+            <button type="submit" class="btn btn-success"><i class="fas fa-save"></i> Lưu thay đổi</button>
+            <a href="@Url.Action("QuanLyPhuThuList")" class="btn btn-secondary">Hủy</a>
+        }
+    </div>
+</div>

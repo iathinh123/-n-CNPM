@@ -1,0 +1,70 @@
+﻿@model IEnumerable<QLKS.Models.PHUTHU>
+@{
+    ViewBag.Title = "Danh mục Phụ thu";
+    Layout = "~/Views/Shared/_LayoutPageAdmin.cshtml";
+}
+
+<div class="row">
+    <div class="col-md-4">
+        <div class="card shadow mb-4">
+            <div class="card-header py-3 bg-warning text-dark">
+                <h6 class="m-0 font-weight-bold"><i class="fas fa-exclamation-triangle"></i> Thêm Loại Phụ thu</h6>
+            </div>
+            <div class="card-body">
+                @using (Html.BeginForm("ThemPhuThuList", "Admin", FormMethod.Post))
+                {
+                    <div class="mb-3">
+                        <label>Tên loại phụ thu (Lỗi vi phạm):</label>
+                        <input type="text" name="TenPT" class="form-control" required placeholder="VD: Vỡ ly, Mất chìa khóa..." />
+                    </div>
+                    <div class="mb-3">
+                        <label>Mức phạt (VNĐ):</label>
+                        <input type="number" name="GiaPT" class="form-control" required min="0" step="1000" />
+                    </div>
+                    <button type="submit" class="btn btn-warning w-100 fw-bold"><i class="fas fa-plus"></i> Thêm mới</button>
+                }
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-8">
+        <div class="card shadow mb-4">
+            <div class="card-header py-3">
+                <h6 class="m-0 font-weight-bold text-black">Danh sách các khoản Phụ thu/Phạt</h6>
+            </div>
+            <div class="card-body">
+                @if (TempData["ThongBao"] != null)
+                {<div class="alert alert-success">@TempData["ThongBao"]</div>}
+                @if (TempData["Loi"] != null)
+                {<div class="alert alert-danger">@TempData["Loi"]</div>}
+
+                <div class="table-responsive">
+                    <table class="table table-bordered table-hover">
+                        <thead class="table-light">
+                            <tr>
+                                <th>Mã</th>
+                                <th>Tên khoản thu</th>
+                                <th>Giá tiền</th>
+                                <th>Thao tác</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var item in Model)
+                            {
+                                <tr>
+                                    <td>@item.MaPT</td>
+                                    <td>@item.TenPT</td>
+                                    <td class="text-danger fw-bold">@string.Format("{0:N0}", item.GiaPT)</td>
+                                    <td>
+                                        <a href="@Url.Action("SuaPhuThuList", new { id = item.MaPT })" class="btn btn-sm btn-info text-white"><i class="fas fa-edit"></i></a>
+                                        <a href="@Url.Action("XoaPhuThuList", new { id = item.MaPT })" class="btn btn-sm btn-danger" onclick="return confirm('Xóa loại phụ thu này?')"><i class="fas fa-trash"></i></a>
+                                    </td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

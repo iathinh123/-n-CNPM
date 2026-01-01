@@ -1,0 +1,241 @@
+﻿@model QLKS.Models.DATPHONG
+@{
+    Layout = null;
+    string trangThai = "Hợp lệ";
+    string badgeClass = "bg-success";
+
+    // Logic xác định trạng thái vé
+    if (DateTime.Now.Date < Model.NgayNhan.Value.Date)
+    {
+        trangThai = "Chưa đến ngày";
+        badgeClass = "bg-warning text-dark";
+    }
+    else if (DateTime.Now.Date > Model.NgayTra.Value.Date)
+    {
+        trangThai = "Đã hoàn tất"; // Hoặc "Đã hết hạn"
+        badgeClass = "bg-secondary";
+    }
+    else
+    {
+        trangThai = "Đang hiệu lực";
+        badgeClass = "bg-primary";
+    }
+}
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chi tiết đặt phòng - @Model.MaDP</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body {
+            background-color: #f0f2f5;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0;
+        }
+
+        .ticket-card {
+            width: 100%;
+            max-width: 450px;
+            background: white;
+            border-radius: 24px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+            overflow: hidden;
+            margin: 20px;
+            position: relative;
+        }
+
+        .header-bg {
+            background: #222;
+            color: white;
+            padding: 30px 20px 40px 20px;
+            text-align: center;
+            position: relative;
+        }
+
+        .header-bg::after {
+            content: '';
+            position: absolute;
+            bottom: -1px;
+            left: 0;
+            width: 100%;
+            height: 30px;
+            background: white;
+            border-radius: 50% 50% 0 0 / 30px 30px 0 0;
+        }
+
+        .status-badge {
+            padding: 6px 16px;
+            border-radius: 50px;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+
+        .info-group {
+            padding: 12px 0;
+            border-bottom: 1px dashed #e0e0e0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .info-group:last-child {
+            border-bottom: none;
+        }
+
+        .label {
+            color: #888;
+            font-size: 13px;
+            font-weight: 500;
+        }
+
+        .value {
+            font-weight: 600;
+            color: #333;
+            text-align: right;
+            font-size: 15px;
+        }
+
+        .service-list {
+            background-color: #f8f9fa;
+            border-radius: 12px;
+            padding: 15px;
+            margin: 15px 0;
+            border: 1px solid #eee;
+        }
+
+        .service-item {
+            display: flex;
+            justify-content: space-between;
+            font-size: 14px;
+            margin-bottom: 6px;
+            color: #555;
+        }
+
+        .total-box {
+            background: #e8f5e9;
+            color: #2e7d32;
+            padding: 15px;
+            border-radius: 12px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 10px;
+        }
+
+        .letter-spacing-1 {
+            letter-spacing: 1px;
+        }
+
+        @@media print {
+            body {
+                background: white;
+            }
+            .ticket-card {
+                box-shadow: none;
+                border: 1px solid #ddd;
+                max-width: 100%;
+                margin: 0;
+            }
+            .header-bg {
+                -webkit-print-color-adjust: exact;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="ticket-card">
+        <div class="header-bg">
+            <h5 class="fw-bold mb-1 letter-spacing-1 text-warning"><i class="fas fa-crown me-2"></i>THE IMPERIAL</h5>
+            <div class="small opacity-75">Chi tiết đặt phòng</div>
+            <div class="mt-3" style="position: relative; z-index: 2;">
+                <span class="status-badge @badgeClass">
+                    <i class="fas fa-circle me-1" style="font-size:8px;"></i> @trangThai
+                </span>
+            </div>
+        </div>
+
+        <div class="p-4 pt-2">
+            <div class="text-center mb-4">
+                <small class="text-muted text-uppercase fw-bold" style="font-size:11px; letter-spacing: 1px;">Mã đặt phòng</small>
+                <h1 class="fw-bold text-dark m-0" style="letter-spacing: 2px;">@Model.MaDP</h1>
+            </div>
+
+            <div class="info-group">
+                <span class="label"><i class="far fa-user me-2"></i>Khách hàng</span>
+                <span class="value">@Model.HoTen</span>
+            </div>
+            <div class="info-group">
+                <span class="label"><i class="far fa-id-card me-2"></i>CCCD/CMND</span>
+                <span class="value">@Model.CCCD</span>
+            </div>
+
+            <div class="info-group">
+                <span class="label"><i class="fas fa-door-open me-2"></i>Phòng số</span>
+                <span class="value text-primary fw-bold">
+                    @(Model.PHONG != null ? Model.PHONG.MaPhong : "Chưa xếp")
+                </span>
+            </div>
+            <div class="info-group">
+                <span class="label"><i class="fas fa-bed me-2"></i>Loại phòng</span>
+                <span class="value">
+                    @(Model.PHONG?.LOAIPHONG?.TenLP ?? "Tiêu chuẩn")
+                </span>
+            </div>
+
+            <div class="info-group">
+                <span class="label">Ngày nhận</span>
+                <span class="value">@string.Format("{0:dd/MM/yyyy}", Model.NgayNhan)</span>
+            </div>
+            <div class="info-group">
+                <span class="label">Ngày trả</span>
+                <span class="value">@string.Format("{0:dd/MM/yyyy}", Model.NgayTra)</span>
+            </div>
+
+            @if (Model.SDDICHVUs != null && Model.SDDICHVUs.Count > 0)
+            {
+                <div class="service-list">
+                    <div class="label fw-bold mb-2 text-dark" style="font-size:12px; text-transform:uppercase;">
+                        <i class="fas fa-concierge-bell me-1"></i> Dịch vụ đi kèm
+                    </div>
+                    @foreach (var sd in Model.SDDICHVUs)
+                    {
+                        if (sd.DICHVU != null)
+                        {
+                            <div class="service-item">
+                                <span>+ @sd.DICHVU.TenDV</span>
+                                <span class="fw-bold">@string.Format("{0:N0}", sd.DICHVU.GiaDV)</span>
+                            </div>
+                        }
+                    }
+                </div>
+            }
+
+            <div class="total-box">
+                <span class="fw-bold">TỔNG CỘNG</span>
+                <span class="fw-bold fs-5">@string.Format("{0:N0} VNĐ", Model.TongTien)</span>
+            </div>
+
+            <div class="text-center mt-4">
+                <small class="text-muted d-block mb-1" style="font-size: 12px;">Phương thức thanh toán</small>
+                <span class="badge bg-light text-dark border px-3 py-2">
+                    <i class="far fa-credit-card me-1"></i>
+                    @(string.IsNullOrEmpty(Model.PhuongThucThanhToan) ? "Tại quầy" : Model.PhuongThucThanhToan)
+                </span>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

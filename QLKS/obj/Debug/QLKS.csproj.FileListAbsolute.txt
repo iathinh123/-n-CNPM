@@ -1,0 +1,596 @@
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\bin\QLKS.dll.config
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\bin\QLKS.dll
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\bin\QLKS.pdb
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\bin\roslyn\csc.exe
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\bin\roslyn\csc.exe.config
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\bin\roslyn\csc.rsp
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\bin\roslyn\csi.exe
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\bin\roslyn\csi.exe.config
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\bin\roslyn\csi.rsp
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.CodeAnalysis.dll
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.CSharp.Core.targets
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.Managed.Core.targets
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.VisualBasic.Core.targets
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.Win32.Primitives.dll
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\bin\roslyn\System.AppContext.dll
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\bin\roslyn\System.Collections.Immutable.dll
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\bin\roslyn\System.Console.dll
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\bin\roslyn\System.Diagnostics.StackTrace.dll
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\bin\roslyn\System.Globalization.Calendars.dll
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\bin\roslyn\System.IO.Compression.dll
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\bin\roslyn\System.IO.Compression.ZipFile.dll
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\bin\roslyn\System.IO.FileSystem.dll
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\bin\roslyn\System.IO.FileSystem.Primitives.dll
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\bin\roslyn\System.Net.Http.dll
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\bin\roslyn\System.Net.Sockets.dll
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\bin\roslyn\System.Reflection.Metadata.dll
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\bin\roslyn\System.Security.Cryptography.Encoding.dll
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\bin\roslyn\System.Security.Cryptography.Primitives.dll
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\bin\roslyn\System.Text.Encoding.CodePages.dll
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\bin\roslyn\System.Threading.Tasks.Extensions.dll
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\bin\roslyn\System.ValueTuple.dll
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\bin\roslyn\System.Xml.ReaderWriter.dll
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\bin\roslyn\System.Xml.XmlDocument.dll
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\bin\roslyn\System.Xml.XPath.dll
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\bin\roslyn\System.Xml.XPath.XDocument.dll
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\bin\roslyn\vbc.exe
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\bin\roslyn\vbc.exe.config
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\bin\roslyn\vbc.rsp
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\bin\roslyn\VBCSCompiler.exe
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\bin\roslyn\VBCSCompiler.exe.config
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\bin\Microsoft.Web.Infrastructure.dll
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\bin\System.Web.Helpers.dll
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\bin\System.Web.Mvc.dll
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\bin\System.Web.Razor.dll
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\bin\System.Web.Webpages.Deployment.dll
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\bin\System.Web.Webpages.dll
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\bin\System.Web.Webpages.Razor.dll
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\bin\System.Web.Razor.xml
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\bin\System.Web.Webpages.xml
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\bin\System.Web.Webpages.Deployment.xml
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\bin\System.Web.Webpages.Razor.xml
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\bin\System.Web.Helpers.xml
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\bin\System.Web.Mvc.xml
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\obj\Debug\QLKS.csproj.AssemblyReference.cache
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\obj\Debug\QLKS.csproj.CoreCompileInputs.cache
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\obj\Debug\QLKS.csproj.Up2Date
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\obj\Debug\QLKS.dll
+E:\Luutrusinhvien\CNPM\DoAnCNPM\QLKS\obj\Debug\QLKS.pdb
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\QLKS.dll.config
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\QLKS.dll
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\QLKS.pdb
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\csc.exe
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\csc.exe.config
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\csc.rsp
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\csi.exe
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\csi.exe.config
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\csi.rsp
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.Managed.Core.targets
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\System.AppContext.dll
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\System.Collections.Immutable.dll
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\System.Console.dll
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\System.Globalization.Calendars.dll
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\System.IO.Compression.dll
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\System.IO.FileSystem.dll
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\System.Net.Http.dll
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\System.Net.Sockets.dll
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\System.Reflection.Metadata.dll
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\System.ValueTuple.dll
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\System.Xml.XmlDocument.dll
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\System.Xml.XPath.dll
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\vbc.exe
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\vbc.exe.config
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\vbc.rsp
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\VBCSCompiler.exe
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\VBCSCompiler.exe.config
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\EntityFramework.dll
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\EntityFramework.SqlServer.dll
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\Microsoft.Web.Infrastructure.dll
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.Helpers.dll
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.Mvc.dll
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.Razor.dll
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.Webpages.Deployment.dll
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.Webpages.dll
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.Webpages.Razor.dll
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\EntityFramework.xml
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\EntityFramework.SqlServer.xml
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.Razor.xml
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.Webpages.xml
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.Webpages.Deployment.xml
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.Webpages.Razor.xml
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.Helpers.xml
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.Mvc.xml
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\obj\Debug\QLKS.csproj.AssemblyReference.cache
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\obj\Debug\QLKS.csproj.CoreCompileInputs.cache
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\obj\Debug\QLKS.csproj.Up2Date
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\obj\Debug\QLKS.dll
+D:\CNPM\DoAnCNPM\DoAnCNPM\QLKS\obj\Debug\QLKS.pdb
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\obj\Debug\QLKS.csproj.AssemblyReference.cache
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\obj\Debug\QLKS.csproj.CoreCompileInputs.cache
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\obj\Debug\QLKS.dll
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\obj\Debug\QLKS.pdb
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\QLKS.dll.config
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\QLKS.dll
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\QLKS.pdb
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\csc.exe
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\csc.exe.config
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\csc.rsp
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\csi.exe
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\csi.exe.config
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\csi.rsp
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\vbc.exe
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\vbc.exe.config
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\vbc.rsp
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\VBCSCompiler.exe
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\EntityFramework.dll
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\EntityFramework.SqlServer.dll
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.Helpers.dll
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.Mvc.dll
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.Razor.dll
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.Webpages.Deployment.dll
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.Webpages.dll
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.Webpages.Razor.dll
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\EntityFramework.xml
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\EntityFramework.SqlServer.xml
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.Razor.xml
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.Webpages.xml
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.Webpages.Deployment.xml
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.Webpages.Razor.xml
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.Helpers.xml
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.Mvc.xml
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\obj\Debug\QLKS.csproj.Up2Date
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.Managed.Core.CurrentVersions.targets
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\System.Buffers.dll
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\System.Memory.dll
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\System.Numerics.Vectors.dll
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\BCrypt.Net-Next.dll
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Buffers.dll
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Memory.dll
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Numerics.Vectors.dll
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\BCrypt.Net-Next.xml
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Buffers.xml
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Memory.xml
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Numerics.Vectors.xml
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\obj\Debug\QLKS.Resources.HomeText.resources
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\obj\Debug\QLKS.Resources.HomeText_en.resources
+C:\Users\admin\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\obj\Debug\QLKS.csproj.GenerateResource.cache
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\QLKS.dll.config
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\QLKS.dll
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\QLKS.pdb
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\csc.exe
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\csc.exe.config
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\csc.rsp
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\csi.exe
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\csi.exe.config
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\csi.rsp
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.Managed.Core.CurrentVersions.targets
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.Managed.Core.targets
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\System.Buffers.dll
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\System.Collections.Immutable.dll
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\System.Memory.dll
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\System.Numerics.Vectors.dll
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\System.Reflection.Metadata.dll
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\System.Runtime.CompilerServices.Unsafe.dll
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\vbc.exe
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\vbc.exe.config
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\vbc.rsp
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\VBCSCompiler.exe
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\VBCSCompiler.exe.config
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\BCrypt.Net-Next.dll
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\EntityFramework.dll
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\EntityFramework.SqlServer.dll
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\Microsoft.Web.Infrastructure.dll
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Buffers.dll
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Memory.dll
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Numerics.Vectors.dll
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Runtime.CompilerServices.Unsafe.dll
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.Helpers.dll
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.Mvc.dll
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.Razor.dll
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.WebPages.Deployment.dll
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.WebPages.dll
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.WebPages.Razor.dll
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\BCrypt.Net-Next.xml
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\EntityFramework.xml
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\EntityFramework.SqlServer.xml
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Buffers.xml
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Memory.xml
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Numerics.Vectors.xml
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Runtime.CompilerServices.Unsafe.xml
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.Helpers.xml
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.Mvc.xml
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.Razor.xml
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.WebPages.xml
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.WebPages.Deployment.xml
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.WebPages.Razor.xml
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\obj\Debug\QLKS.csproj.AssemblyReference.cache
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\obj\Debug\QLKS.Resources.HomeText.resources
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\obj\Debug\QLKS.Resources.HomeText_en.resources
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\obj\Debug\QLKS.csproj.GenerateResource.cache
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\obj\Debug\QLKS.csproj.CoreCompileInputs.cache
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\obj\Debug\QLKS.csproj.Up2Date
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\obj\Debug\QLKS.dll
+D:\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\obj\Debug\QLKS.pdb
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\QLKS.dll.config
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\QLKS.dll
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\QLKS.pdb
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\csc.exe
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\csc.exe.config
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\csc.rsp
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\csi.exe
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\csi.exe.config
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\csi.rsp
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.Managed.Core.CurrentVersions.targets
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\System.Buffers.dll
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\System.Memory.dll
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\System.Numerics.Vectors.dll
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\vbc.exe
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\vbc.exe.config
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\vbc.rsp
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\VBCSCompiler.exe
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\BCrypt.Net-Next.dll
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\EntityFramework.dll
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\EntityFramework.SqlServer.dll
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Buffers.dll
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Memory.dll
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Numerics.Vectors.dll
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.Helpers.dll
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.Mvc.dll
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.Razor.dll
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.WebPages.Deployment.dll
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.WebPages.dll
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.WebPages.Razor.dll
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\BCrypt.Net-Next.xml
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\EntityFramework.xml
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\EntityFramework.SqlServer.xml
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Buffers.xml
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Memory.xml
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Numerics.Vectors.xml
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.Helpers.xml
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.Mvc.xml
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.Razor.xml
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.WebPages.xml
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.WebPages.Deployment.xml
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.WebPages.Razor.xml
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\obj\Debug\QLKS.csproj.AssemblyReference.cache
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\obj\Debug\QLKS.Resources.HomeText.resources
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\obj\Debug\QLKS.Resources.HomeText_en.resources
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\obj\Debug\QLKS.csproj.GenerateResource.cache
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\obj\Debug\QLKS.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\obj\Debug\QLKS.csproj.Up2Date
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\obj\Debug\QLKS.dll
+C:\Users\Administrator\Downloads\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\obj\Debug\QLKS.pdb
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\QLKS.dll.config
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\QLKS.dll
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\QLKS.pdb
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\csc.exe
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\csc.exe.config
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\csc.rsp
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\csi.exe
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\csi.exe.config
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\csi.rsp
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.Managed.Core.CurrentVersions.targets
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\System.Buffers.dll
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\System.Memory.dll
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\System.Numerics.Vectors.dll
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\vbc.exe
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\vbc.exe.config
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\vbc.rsp
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\VBCSCompiler.exe
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\BCrypt.Net-Next.dll
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\EntityFramework.dll
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\EntityFramework.SqlServer.dll
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Buffers.dll
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Memory.dll
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Numerics.Vectors.dll
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.Helpers.dll
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.Mvc.dll
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.Razor.dll
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.WebPages.Deployment.dll
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.WebPages.dll
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.WebPages.Razor.dll
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\BCrypt.Net-Next.xml
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\EntityFramework.xml
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\EntityFramework.SqlServer.xml
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Buffers.xml
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Memory.xml
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Numerics.Vectors.xml
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.Helpers.xml
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.Mvc.xml
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.Razor.xml
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.WebPages.xml
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.WebPages.Deployment.xml
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.WebPages.Razor.xml
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\obj\Debug\QLKS.csproj.AssemblyReference.cache
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\obj\Debug\QLKS.Resources.HomeText.resources
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\obj\Debug\QLKS.Resources.HomeText_en.resources
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\obj\Debug\QLKS.csproj.GenerateResource.cache
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\obj\Debug\QLKS.csproj.CoreCompileInputs.cache
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\obj\Debug\QLKS.csproj.Up2Date
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\obj\Debug\QLKS.dll
+C:\Users\admin\Downloads\DoAnCNPM (1)\DoAnCNPM\DoAnCNPM\DoAnCNPM\QLKS\obj\Debug\QLKS.pdb
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\QLKS.dll.config
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\QLKS.dll
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\QLKS.pdb
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\csc.exe
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\csc.exe.config
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\csc.rsp
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\csi.exe
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\csi.exe.config
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\csi.rsp
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.Managed.Core.CurrentVersions.targets
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.Managed.Core.targets
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\System.Buffers.dll
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\System.Collections.Immutable.dll
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\System.Memory.dll
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\System.Numerics.Vectors.dll
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\System.Reflection.Metadata.dll
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\System.Runtime.CompilerServices.Unsafe.dll
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\vbc.exe
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\vbc.exe.config
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\vbc.rsp
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\VBCSCompiler.exe
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\roslyn\VBCSCompiler.exe.config
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\BCrypt.Net-Next.dll
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\EntityFramework.dll
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\EntityFramework.SqlServer.dll
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\Microsoft.Web.Infrastructure.dll
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Buffers.dll
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Memory.dll
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Numerics.Vectors.dll
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Runtime.CompilerServices.Unsafe.dll
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.Helpers.dll
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.Mvc.dll
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.Razor.dll
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.WebPages.Deployment.dll
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.WebPages.dll
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.WebPages.Razor.dll
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\BCrypt.Net-Next.xml
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\EntityFramework.xml
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\EntityFramework.SqlServer.xml
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Buffers.xml
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Memory.xml
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Numerics.Vectors.xml
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Runtime.CompilerServices.Unsafe.xml
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.Helpers.xml
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.Mvc.xml
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.Razor.xml
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.WebPages.xml
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.WebPages.Deployment.xml
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\System.Web.WebPages.Razor.xml
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\obj\Debug\QLKS.csproj.AssemblyReference.cache
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\obj\Debug\QLKS.Resources.HomeText.resources
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\obj\Debug\QLKS.Resources.HomeText_en.resources
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\obj\Debug\QLKS.csproj.GenerateResource.cache
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\obj\Debug\QLKS.csproj.CoreCompileInputs.cache
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\obj\Debug\QLKS.csproj.Up2Date
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\obj\Debug\QLKS.dll
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\obj\Debug\QLKS.pdb
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\Google.Apis.Auth.dll
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\Google.Apis.Core.dll
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\Google.Apis.dll
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\Newtonsoft.Json.dll
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\Google.Apis.pdb
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\Google.Apis.xml
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\Google.Apis.Auth.pdb
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\Google.Apis.Auth.xml
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\Google.Apis.Core.pdb
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\Google.Apis.Core.xml
+D:\DoAnCNPM_TiengViet\DoAnCNPM\DoAnCNPM\QLKS\bin\Newtonsoft.Json.xml
+D:\DoAnCNPM_CodeXong\QLKS\bin\QLKS.dll.config
+D:\DoAnCNPM_CodeXong\QLKS\bin\QLKS.dll
+D:\DoAnCNPM_CodeXong\QLKS\bin\QLKS.pdb
+D:\DoAnCNPM_CodeXong\QLKS\bin\roslyn\csc.exe
+D:\DoAnCNPM_CodeXong\QLKS\bin\roslyn\csc.exe.config
+D:\DoAnCNPM_CodeXong\QLKS\bin\roslyn\csc.rsp
+D:\DoAnCNPM_CodeXong\QLKS\bin\roslyn\csi.exe
+D:\DoAnCNPM_CodeXong\QLKS\bin\roslyn\csi.exe.config
+D:\DoAnCNPM_CodeXong\QLKS\bin\roslyn\csi.rsp
+D:\DoAnCNPM_CodeXong\QLKS\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\DoAnCNPM_CodeXong\QLKS\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\DoAnCNPM_CodeXong\QLKS\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\DoAnCNPM_CodeXong\QLKS\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\DoAnCNPM_CodeXong\QLKS\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\DoAnCNPM_CodeXong\QLKS\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\DoAnCNPM_CodeXong\QLKS\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\DoAnCNPM_CodeXong\QLKS\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\DoAnCNPM_CodeXong\QLKS\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\DoAnCNPM_CodeXong\QLKS\bin\roslyn\Microsoft.Managed.Core.CurrentVersions.targets
+D:\DoAnCNPM_CodeXong\QLKS\bin\roslyn\Microsoft.Managed.Core.targets
+D:\DoAnCNPM_CodeXong\QLKS\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\DoAnCNPM_CodeXong\QLKS\bin\roslyn\System.Buffers.dll
+D:\DoAnCNPM_CodeXong\QLKS\bin\roslyn\System.Collections.Immutable.dll
+D:\DoAnCNPM_CodeXong\QLKS\bin\roslyn\System.Memory.dll
+D:\DoAnCNPM_CodeXong\QLKS\bin\roslyn\System.Numerics.Vectors.dll
+D:\DoAnCNPM_CodeXong\QLKS\bin\roslyn\System.Reflection.Metadata.dll
+D:\DoAnCNPM_CodeXong\QLKS\bin\roslyn\System.Runtime.CompilerServices.Unsafe.dll
+D:\DoAnCNPM_CodeXong\QLKS\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\DoAnCNPM_CodeXong\QLKS\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\DoAnCNPM_CodeXong\QLKS\bin\roslyn\vbc.exe
+D:\DoAnCNPM_CodeXong\QLKS\bin\roslyn\vbc.exe.config
+D:\DoAnCNPM_CodeXong\QLKS\bin\roslyn\vbc.rsp
+D:\DoAnCNPM_CodeXong\QLKS\bin\roslyn\VBCSCompiler.exe
+D:\DoAnCNPM_CodeXong\QLKS\bin\roslyn\VBCSCompiler.exe.config
+D:\DoAnCNPM_CodeXong\QLKS\bin\BCrypt.Net-Next.dll
+D:\DoAnCNPM_CodeXong\QLKS\bin\EntityFramework.dll
+D:\DoAnCNPM_CodeXong\QLKS\bin\EntityFramework.SqlServer.dll
+D:\DoAnCNPM_CodeXong\QLKS\bin\Google.Apis.Auth.dll
+D:\DoAnCNPM_CodeXong\QLKS\bin\Google.Apis.Core.dll
+D:\DoAnCNPM_CodeXong\QLKS\bin\Google.Apis.dll
+D:\DoAnCNPM_CodeXong\QLKS\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\DoAnCNPM_CodeXong\QLKS\bin\Microsoft.Web.Infrastructure.dll
+D:\DoAnCNPM_CodeXong\QLKS\bin\Newtonsoft.Json.dll
+D:\DoAnCNPM_CodeXong\QLKS\bin\System.Buffers.dll
+D:\DoAnCNPM_CodeXong\QLKS\bin\System.Memory.dll
+D:\DoAnCNPM_CodeXong\QLKS\bin\System.Numerics.Vectors.dll
+D:\DoAnCNPM_CodeXong\QLKS\bin\System.Runtime.CompilerServices.Unsafe.dll
+D:\DoAnCNPM_CodeXong\QLKS\bin\System.Web.Helpers.dll
+D:\DoAnCNPM_CodeXong\QLKS\bin\System.Web.Mvc.dll
+D:\DoAnCNPM_CodeXong\QLKS\bin\System.Web.Razor.dll
+D:\DoAnCNPM_CodeXong\QLKS\bin\System.Web.WebPages.Deployment.dll
+D:\DoAnCNPM_CodeXong\QLKS\bin\System.Web.WebPages.dll
+D:\DoAnCNPM_CodeXong\QLKS\bin\System.Web.WebPages.Razor.dll
+D:\DoAnCNPM_CodeXong\QLKS\bin\BCrypt.Net-Next.xml
+D:\DoAnCNPM_CodeXong\QLKS\bin\EntityFramework.xml
+D:\DoAnCNPM_CodeXong\QLKS\bin\EntityFramework.SqlServer.xml
+D:\DoAnCNPM_CodeXong\QLKS\bin\Google.Apis.pdb
+D:\DoAnCNPM_CodeXong\QLKS\bin\Google.Apis.xml
+D:\DoAnCNPM_CodeXong\QLKS\bin\Google.Apis.Auth.pdb
+D:\DoAnCNPM_CodeXong\QLKS\bin\Google.Apis.Auth.xml
+D:\DoAnCNPM_CodeXong\QLKS\bin\Google.Apis.Core.pdb
+D:\DoAnCNPM_CodeXong\QLKS\bin\Google.Apis.Core.xml
+D:\DoAnCNPM_CodeXong\QLKS\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\DoAnCNPM_CodeXong\QLKS\bin\Newtonsoft.Json.xml
+D:\DoAnCNPM_CodeXong\QLKS\bin\System.Buffers.xml
+D:\DoAnCNPM_CodeXong\QLKS\bin\System.Memory.xml
+D:\DoAnCNPM_CodeXong\QLKS\bin\System.Numerics.Vectors.xml
+D:\DoAnCNPM_CodeXong\QLKS\bin\System.Runtime.CompilerServices.Unsafe.xml
+D:\DoAnCNPM_CodeXong\QLKS\bin\System.Web.Helpers.xml
+D:\DoAnCNPM_CodeXong\QLKS\bin\System.Web.Mvc.xml
+D:\DoAnCNPM_CodeXong\QLKS\bin\System.Web.Razor.xml
+D:\DoAnCNPM_CodeXong\QLKS\bin\System.Web.WebPages.xml
+D:\DoAnCNPM_CodeXong\QLKS\bin\System.Web.WebPages.Deployment.xml
+D:\DoAnCNPM_CodeXong\QLKS\bin\System.Web.WebPages.Razor.xml
+D:\DoAnCNPM_CodeXong\QLKS\obj\Debug\QLKS.csproj.AssemblyReference.cache
+D:\DoAnCNPM_CodeXong\QLKS\obj\Debug\QLKS.Resources.HomeText.resources
+D:\DoAnCNPM_CodeXong\QLKS\obj\Debug\QLKS.Resources.HomeText_en.resources
+D:\DoAnCNPM_CodeXong\QLKS\obj\Debug\QLKS.csproj.GenerateResource.cache
+D:\DoAnCNPM_CodeXong\QLKS\obj\Debug\QLKS.csproj.CoreCompileInputs.cache
+D:\DoAnCNPM_CodeXong\QLKS\obj\Debug\QLKS.csproj.Up2Date
+D:\DoAnCNPM_CodeXong\QLKS\obj\Debug\QLKS.dll
+D:\DoAnCNPM_CodeXong\QLKS\obj\Debug\QLKS.pdb

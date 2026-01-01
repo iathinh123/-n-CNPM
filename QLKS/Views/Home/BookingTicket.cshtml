@@ -1,0 +1,292 @@
+﻿@model QLKS.Models.DATPHONG
+@{
+    Layout = null;
+    string checkIn = Model.NgayNhan.HasValue ? Model.NgayNhan.Value.ToString("dd/MM") : "N/A";
+    string checkOut = Model.NgayTra.HasValue ? Model.NgayTra.Value.ToString("dd/MM") : "N/A";
+
+    string roomType = Model.PHONG != null && Model.PHONG.LOAIPHONG != null
+                      ? Model.PHONG.LOAIPHONG.TenLP
+                      : "Tiêu chuẩn";
+
+    string ngrokDomain = "https://ophelia-unstatued-seemingly.ngrok-free.dev";
+    string targetUrl = ngrokDomain + Url.Action("ThongTinVe", "Home", new { id = Model.MaDP });
+}
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Vé đặt phòng - @Model.MaDP</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body {
+            background-color: #222;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        .ticket-container {
+            background: white;
+            width: 380px;
+            border-radius: 25px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            position: relative;
+        }
+
+            .ticket-container::before, .ticket-container::after {
+                content: "";
+                position: absolute;
+                background-color: #222;
+                width: 30px;
+                height: 30px;
+                border-radius: 50%;
+                top: 72%;
+                transform: translateY(-50%);
+            }
+
+            .ticket-container::before {
+                left: -15px;
+            }
+
+            .ticket-container::after {
+                right: -15px;
+            }
+
+        .header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+
+        .back-btn {
+            font-size: 20px;
+            color: black;
+            text-decoration: none;
+            margin-right: 15px;
+        }
+
+        .title {
+            flex-grow: 1;
+            text-align: center;
+            font-weight: bold;
+            font-size: 18px;
+            margin-right: 20px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .hotel-name {
+            text-align: center;
+            font-weight: bold;
+            font-size: 16px;
+            margin-bottom: 15px;
+            color: #d4af37;
+        }
+
+        .qr-code {
+            text-align: center;
+            margin: 15px 0;
+        }
+
+            .qr-code img {
+                width: 140px;
+                height: 140px;
+                border: 4px solid #f0f0f0;
+                border-radius: 10px;
+            }
+
+        .booking-id {
+            text-align: center;
+            color: #555;
+            font-size: 13px;
+            margin-bottom: 20px;
+            letter-spacing: 0.5px;
+        }
+
+            .booking-id span {
+                color: black;
+                font-weight: 900;
+                font-size: 16px;
+            }
+
+        .info-group {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 8px;
+            font-size: 14px;
+        }
+
+        .label {
+            color: #888;
+            font-size: 12px;
+        }
+
+        .value {
+            font-weight: 600;
+            color: #333;
+        }
+
+        .date-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 12px;
+            margin: 20px 0;
+            border: 1px dashed #ddd;
+        }
+
+        .date-box {
+            background: black;
+            color: white;
+            padding: 6px 12px;
+            border-radius: 6px;
+            font-size: 12px;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .services-section {
+            border-top: 2px dashed #eee;
+            margin-top: 15px;
+            padding-top: 15px;
+        }
+
+        .service-row {
+            display: flex;
+            justify-content: space-between;
+            font-size: 13px;
+            margin-bottom: 5px;
+            color: #555;
+        }
+
+        .total-section {
+            border-top: 2px solid #333;
+            margin-top: 15px;
+            padding-top: 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .total-label {
+            font-size: 16px;
+            font-weight: bold;
+        }
+
+        .total-price {
+            font-size: 20px;
+            font-weight: bold;
+            color: #e74c3c;
+        }
+
+        .btn-download {
+            background: black;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            border-radius: 12px;
+            text-decoration: none;
+            display: block;
+            margin-top: 25px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+            .btn-download:hover {
+                background: #333;
+            }
+    </style>
+</head>
+<body>
+
+    <div class="ticket-container">
+        <div class="header">
+            <a href="@Url.Action("Index", "Home")" class="back-btn"><i class="fas fa-chevron-left"></i></a>
+            <div class="title">Phiếu Đặt Phòng</div>
+        </div>
+
+        <div class="hotel-name"> The Imperial Hotel</div>
+
+        <div class="booking-id">
+            MÃ ĐẶT PHÒNG: <span>@Model.MaDP</span>
+        </div>
+
+        <div class="qr-code">
+            <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=@HttpUtility.UrlEncode(targetUrl)" alt="QR Code" />
+        </div>
+
+        <div class="info-group">
+            <span class="label">Khách hàng</span>
+            <span class="value">@Model.HoTen</span>
+        </div>
+        <div class="info-group">
+            <span class="label">Số điện thoại</span>
+            <span class="value">@Model.SDT</span>
+        </div>
+
+        <div class="date-row">
+            <div style="text-align: center;">
+                <div class="label" style="margin-bottom:5px">Ngày nhận</div>
+                <div class="date-box">
+                    @checkIn <i class="far fa-clock"></i>
+                </div>
+            </div>
+
+            <div style="color: #ccc;">----------------</div>
+
+            <div style="text-align: center;">
+                <div class="label" style="margin-bottom:5px">Ngày trả</div>
+                <div class="date-box">
+                    @checkOut <i class="far fa-clock"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="info-group">
+            <span class="label">Loại phòng</span>
+            <span class="value">@roomType</span>
+        </div>
+        <div class="info-group">
+            <span class="label">Số lượng</span>
+            <span class="value">@Model.SoPhong Phòng</span>
+        </div>
+
+        @if (Model.SDDICHVUs != null && Model.SDDICHVUs.Count > 0)
+        {
+            <div class="services-section">
+                <div class="label" style="margin-bottom: 8px; font-weight:bold; color:#333">Dịch vụ đi kèm:</div>
+                @foreach (var sd in Model.SDDICHVUs)
+                {
+                    if (sd.DICHVU != null)
+                    {
+                        <div class="service-row">
+                            <span>+ @sd.DICHVU.TenDV</span>
+                            <span style="font-weight:600">@string.Format("{0:N0}", sd.DICHVU.GiaDV)</span>
+                        </div>
+                    }
+                }
+            </div>
+        }
+
+        <div class="total-section">
+            <span class="total-label">TỔNG CỘNG</span>
+            <span class="total-price">@string.Format("{0:N0} đ", Model.TongTien)</span>
+        </div>
+
+        <a href="javascript:window.print()" class="btn-download">
+            <i class="fas fa-download me-2"></i> Tải / In Vé
+        </a>
+
+    </div>
+
+</body>
+</html>

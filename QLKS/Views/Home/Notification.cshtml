@@ -1,0 +1,91 @@
+﻿@model List<QLKS.Models.DATPHONG>
+
+@{
+    ViewBag.Title = "Thông báo";
+    Layout = "~/Views/Shared/_LayoutPage.cshtml";
+}
+
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <h3 class="fw-bold"><i class="fas fa-bell text-warning me-2"></i>Thông báo</h3>
+                <span class="badge bg-danger rounded-pill">@Model.Count mới</span>
+            </div>
+
+            <div class="list-group shadow-sm">
+
+                <div class="list-group-item list-group-item-action p-3 border-0 border-bottom">
+                    <div class="d-flex w-100 justify-content-between">
+                        <h6 class="mb-1 text-primary fw-bold">
+                            <i class="fas fa-star me-2"></i>Xin chào !
+                        </h6>
+                        <small class="text-muted">Vừa xong</small>
+                    </div>
+                    <p class="mb-1 text-muted">@ViewBag.WelcomeMsg</p>
+                </div>
+
+                @if (Model != null && Model.Count > 0)
+                {
+                    foreach (var item in Model)
+                    {
+                        string timeAgo = item.NgayNhan.HasValue ? item.NgayNhan.Value.ToString("dd/MM/yyyy") : "N/A";
+
+                        string tongTien = item.TongTien.ToString("#,##0");
+
+                        <a href="@Url.Action("BookingSummary", "Home", new { id = item.MaDP })" class="list-group-item list-group-item-action p-3 border-0 border-bottom">
+                            <div class="d-flex w-100 justify-content-between">
+                                <h6 class="mb-1 fw-bold">
+                                    <i class="fas fa-check-circle text-success me-2"></i>Đặt phòng thành công
+                                </h6>
+                                <small class="text-muted">@timeAgo</small>
+                            </div>
+                            <p class="mb-1 mt-1">
+                                Đơn đặt phòng <strong>@item.MaDP</strong> của bạn đã được xử lý thành công.
+                                Tổng thanh toán: <span class="text-danger fw-bold">@tongTien VNĐ</span>.
+                            </p>
+                        </a>
+                    }
+                }
+                else
+                {
+                    <div class="text-center py-5">
+                        <i class="fas fa-bell-slash fa-3x text-muted mb-3"></i>
+                        <p class="text-muted">Bạn chưa có thông báo nào.</p>
+                    </div>
+                }
+
+                <div class="list-group-item list-group-item-action p-3 border-0">
+                    <div class="d-flex w-100 justify-content-between">
+                        <h6 class="mb-1 text-danger fw-bold">
+                            <i class="fas fa-gift me-2"></i>Khuyến mãi Mùa Hè
+                        </h6>
+                        <small class="text-muted">Cũ</small>
+                    </div>
+                    <p class="mb-1 text-muted">Giảm ngay 20% cho tất cả các đặt phòng trong mùa hè này. Xem ngay!</p>
+                </div>
+
+            </div>
+
+            <div class="text-center mt-3">
+                <button class="btn btn-link text-muted text-decoration-none">Đánh dấu tất cả là đã đọc</button>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<style>
+    .list-group-item {
+        border-radius: 10px !important;
+        margin-bottom: 10px;
+        transition: transform 0.2s;
+    }
+
+        .list-group-item:hover {
+            background-color: #f8f9fa;
+            transform: scale(1.01);
+            cursor: pointer;
+        }
+</style>

@@ -1,0 +1,81 @@
+﻿@{
+    ViewBag.Title = "Dashboard";
+    Layout = "~/Views/Shared/_LayoutPageAdmin.cshtml"; // Đảm bảo trỏ đúng tên Layout bạn vừa sửa
+}
+
+<div class="container-fluid">
+    <h2 class="mt-4 mb-4 fw-bold text-secondary">Tổng quan hệ thống</h2>
+
+    <div class="row">
+
+        <div class="col-xl-3 col-md-6 mb-4">
+            <div class="card border-left-success shadow h-100 py-2 border-0" style="background: #1cc88a; color: white;">
+                <div class="card-body">
+                    <div class="row no-gutters align-items-center">
+                        <div class="col mr-2">
+                            <div class="text-xs font-weight-bold text-uppercase mb-1">Doanh thu</div>
+                            <div class="h3 mb-0 font-weight-bold">@ViewBag.DoanhThu VND</div>
+                        </div>
+                        <div class="col-auto">
+                            <i class="fas fa-dollar-sign fa-2x text-gray-300"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-xl-3 col-md-6 mb-4">
+            <div class="card border-left-primary shadow h-100 py-2 border-0" style="background: #4e73df; color: white;">
+                <div class="card-body">
+                    <div class="row no-gutters align-items-center">
+                        <div class="col mr-2">
+                            <div class="text-xs font-weight-bold text-uppercase mb-1">Tổng số phòng</div>
+                            <div class="h3 mb-0 font-weight-bold">@ViewBag.TongSoPhong</div>
+                        </div>
+                        <div class="col-auto">
+                            <i class="fas fa-bed fa-2x text-gray-300"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-xl-3 col-md-6 mb-4">
+            <div class="card border-left-info shadow h-100 py-2 border-0" style="background: #36b9cc; color: white;">
+                <div class="card-body">
+                    <div class="row no-gutters align-items-center">
+                        <div class="col mr-2">
+                            <div class="text-xs font-weight-bold text-uppercase mb-1">Phòng trống</div>
+                            <div class="h3 mb-0 font-weight-bold">@ViewBag.PhongTrong</div>
+                        </div>
+                        <div class="col-auto">
+                            <i class="fas fa-check-circle fa-2x text-gray-300"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-xl-3 col-md-6 mb-4">
+            <div class="card border-left-warning shadow h-100 py-2 border-0" style="background: #f6c23e; color: white;">
+                <div class="card-body">
+                    <div class="row no-gutters align-items-center">
+                        <div class="col mr-2">
+                            <div class="text-xs font-weight-bold text-uppercase mb-1">Đơn đặt phòng</div>
+                            <div class="h3 mb-0 font-weight-bold">@ViewBag.DonDatPhong</div>
+                        </div>
+                        <div class="col-auto">
+                            <i class="fas fa-clipboard-list fa-2x text-gray-300"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="text-center mt-5">
+        <img src="https://img.freepik.com/free-vector/data-extraction-concept-illustration_114360-4766.jpg" style="width: 300px; opacity: 0.5;" />
+        <p class="text-muted mt-3">Hệ thống quản trị khách sạn The Imperial</p>
+    </div>
+
+</div>

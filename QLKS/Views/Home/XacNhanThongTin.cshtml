@@ -1,0 +1,83 @@
+﻿@model QLKS.Models.BookingPhongs2
+@{
+    Layout = "~/Views/Shared/_LayoutPage.cshtml";
+}
+
+<div class="container mt-4">
+    <div class="card shadow-sm p-4">
+
+        <h3 class="text-center mb-4">Xác nhận thông tin</h3>
+
+        @using (Html.BeginForm("XacNhanThongTin", "Home", FormMethod.Post, new { enctype = "multipart/form-data" }))
+        {
+            @Html.AntiForgeryToken()
+
+            @Html.HiddenFor(m => m.MaPhong)
+            @Html.HiddenFor(m => m.TenPhong)
+            @Html.HiddenFor(m => m.NgayNhan)
+            @Html.HiddenFor(m => m.NgayTra)
+            @Html.HiddenFor(m => m.SoDem)
+            @Html.HiddenFor(m => m.TongTien)
+            @Html.HiddenFor(m => m.DatCoc)
+
+            <div class="mb-3">
+                <label class="form-label">Họ tên</label>
+                @Html.TextBoxFor(m => m.HoTen, new { @class = "form-control" })
+                <div class="text-danger">@Html.ValidationMessageFor(m => m.HoTen)</div>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Email</label>
+                @Html.TextBoxFor(m => m.Gmail, new { @class = "form-control" })
+                <div class="text-danger">@Html.ValidationMessageFor(m => m.Gmail)</div>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Số điện thoại</label>
+                @Html.TextBoxFor(m => m.SDT, new { @class = "form-control" })
+                <div class="text-danger">@Html.ValidationMessageFor(m => m.SDT)</div>
+            </div>
+
+            <div class="mb-3">
+                <div class="form-group mb-3">
+                    <label class="fw-bold">Số Căn cước công dân (CCCD/CMND):</label>
+
+                    <input type="text"
+                           name="CCCD"
+                           class="form-control"
+                           placeholder="Nhập số CCCD (12 số)"
+                           required
+                           pattern="[0-9]{9,12}"
+                           title="Vui lòng nhập đúng 9 hoặc 12 số CCCD/CMND" />
+
+                </div>
+            </div>
+
+            <div class="mb-4 mt-4">
+                <label class="form-label fw-bold">Phương thức thanh toán</label>
+
+                <div class="card p-3">
+
+                    <div class="form-check mb-2">
+                        @Html.RadioButtonFor(m => m.PhuongThucThanhToan, "Thanh toán bằng thẻ",
+                            new { @class = "form-check-input", @id = "pt1" })
+                        <label class="form-check-label" for="pt1">
+                            <i class="fa fa-credit-card me-2 text-primary"></i> Thanh toán bằng thẻ (Visa/MasterCard)
+                        </label>
+                    </div>
+
+                    <div class="form-check">
+                        @Html.RadioButtonFor(m => m.PhuongThucThanhToan, "Thanh toán trực tiếp tại quầy",
+                            new { @class = "form-check-input", @id = "pt2" })
+                        <label class="form-check-label" for="pt2">
+                            <i class="fa fa-money-bill-wave me-2 text-success"></i> Thanh toán trực tiếp tại quầy
+                        </label>
+                    </div>
+
+                </div>
+            </div>
+
+            <button type="submit" class="btn btn-dark w-100 py-2">Tiếp tục →</button>
+        }
+    </div>
+</div>

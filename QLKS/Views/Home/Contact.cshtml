@@ -1,0 +1,64 @@
+﻿@{
+    ViewBag.Title = "Liên hệ";
+    Layout = "~/Views/Shared/_LayoutPage.cshtml";
+}
+
+<div class="container py-5">
+    <div class="text-center mb-5">
+        <h2 class="fw-bold">Liên Hệ Với Chúng Tôi</h2>
+        <p class="text-muted">Chúng tôi luôn sẵn sàng lắng nghe. Dưới đây là cách bạn có thể liên lạc với chúng tôi.</p>
+    </div>
+
+    <div class="row">
+        <div class="col-lg-6 mb-4">
+            <div class="row mb-4">
+                <div class="col-md-6 mb-3">
+                    <div class="p-4 bg-light rounded h-100">
+                        <i class="fas fa-map-marker-alt fa-2x text-primary mb-3"></i>
+                        <h5 class="fw-bold">Địa chỉ</h5>
+                        <p class="text-muted mb-0">159 Thùy Vân, Phường Thắng Tam, TP. Vũng Tàu, Việt Nam</p>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-3">
+                    <div class="p-4 bg-light rounded h-100">
+                        <i class="fas fa-phone fa-2x text-primary mb-3"></i>
+                        <h5 class="fw-bold">Điện thoại</h5>
+                        <p class="text-muted mb-0">+84 912 345 678<br>+84 28 3823 4567</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="rounded overflow-hidden shadow-sm">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3924.627295881672!2d107.09115731479365!3d10.352456392606554!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31756fcba562c267%3A0xd3b32062536830f!2sThe%20Imperial%20Hotel%20Vung%20Tau!5e0!3m2!1sen!2s!4v1625631234567!5m2!1sen!2s"
+                        width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+
+        <div class="col-lg-6">
+            <div class="card shadow border-0 p-4">
+                <h4 class="fw-bold mb-4">Gửi tin nhắn</h4>
+                <form>
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label fw-bold">Họ tên</label>
+                            <input type="text" class="form-control" placeholder="Nhập họ tên của bạn">
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label fw-bold">Email</label>
+                            <input type="email" class="form-control" placeholder="Nhập email của bạn">
+                        </div>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label fw-bold">Chủ đề</label>
+                        <input type="text" class="form-control" placeholder="Chủ đề liên hệ">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label fw-bold">Nội dung</label>
+                        <textarea class="form-control" rows="5" placeholder="Nhập nội dung tin nhắn..."></textarea>
+                    </div>
+                    <button type="button" class="btn btn-dark w-100 py-2">Gửi Ngay</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>

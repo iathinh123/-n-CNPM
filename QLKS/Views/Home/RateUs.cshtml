@@ -1,0 +1,106 @@
+﻿@{
+    ViewBag.Title = "Đánh giá dịch vụ";
+    Layout = "~/Views/Shared/_LayoutPage.cshtml";
+}
+
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+
+            <div class="card shadow border-0 text-center p-4" style="border-radius: 20px;">
+
+
+                <h3 class="fw-bold mb-3">Đánh giá trải nghiệm</h3>
+                <p class="text-muted mb-4">Quý khách cảm thấy thế nào về The Imperial Hotel?</p>
+
+                @using (Html.BeginForm("RateUs", "Home", FormMethod.Post))
+                {
+                    @Html.AntiForgeryToken()
+
+                    <div class="rating-stars mb-4">
+                        <input type="hidden" name="rating" id="ratingValue" value="5" />
+
+                        <i class="fas fa-star star-icon" data-value="1"></i>
+                        <i class="fas fa-star star-icon" data-value="2"></i>
+                        <i class="fas fa-star star-icon" data-value="3"></i>
+                        <i class="fas fa-star star-icon" data-value="4"></i>
+                        <i class="fas fa-star star-icon active" data-value="5"></i>
+                    </div>
+
+                    <div class="form-group mb-4">
+                        <textarea name="comment" class="form-control bg-light border-0" rows="5" placeholder="Hãy chia sẻ điều bạn hài lòng hoặc điều chúng tôi cần cải thiện..." style="border-radius: 15px; padding: 15px;" required></textarea>
+                    </div>
+
+                    <div class="d-grid gap-2">
+                        <button type="submit" class="btn btn-dark py-3 fw-bold" style="border-radius: 12px;">Gửi Đánh Giá</button>
+                        <a href="@Url.Action("Index", "Home")" class="btn btn-link text-muted text-decoration-none">Để sau</a>
+                    </div>
+                }
+            </div>
+        </div>
+    </div>
+</div>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+<style>
+    .rating-stars {
+        font-size: 2.5rem;
+        cursor: pointer;
+        color: #ddd;
+    }
+
+    .star-icon.active,
+    .star-icon.hover {
+        color: #FFD700;
+        text-shadow: 0 0 10px rgba(255, 215, 0, 0.5);
+        transition: color 0.2s;
+    }
+</style>
+
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        const stars = document.querySelectorAll(".star-icon");
+        const ratingInput = document.getElementById("ratingValue");
+
+        stars.forEach(star => {
+            star.addEventListener("click", function () {
+                const value = this.getAttribute("data-value");
+                ratingInput.value = value;
+                updateStars(value);
+            });
+
+            star.addEventListener("mouseover", function () {
+                const value = this.getAttribute("data-value");
+                highlightStars(value);
+            });
+
+            star.addEventListener("mouseout", function () {
+                const currentValue = ratingInput.value;
+                updateStars(currentValue);
+            });
+        });
+
+        function updateStars(value) {
+            stars.forEach(s => {
+                if (s.getAttribute("data-value") <= value) {
+                    s.classList.add("active");
+                } else {
+                    s.classList.remove("active");
+                }
+                s.classList.remove("hover");
+            });
+        }
+
+        function highlightStars(value) {
+            stars.forEach(s => {
+                if (s.getAttribute("data-value") <= value) {
+                    s.classList.add("hover");
+                } else {
+                    s.classList.remove("hover");
+                }
+                s.classList.remove("active");
+            });
+        }
+    });
+</script>

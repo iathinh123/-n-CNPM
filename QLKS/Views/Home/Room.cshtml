@@ -1,0 +1,88 @@
+﻿@model IEnumerable<QLKS.Models.LOAIPHONG>
+
+@{
+    ViewBag.Title = "Danh sách phòng";
+    Layout = "~/Views/Shared/_LayoutPage.cshtml";
+}
+
+<div class="container-fluid bg-dark text-white text-center py-5 mb-4">
+    <h1 class="fw-bold">Phòng Nghỉ</h1>
+    <p>Khám phá các hạng phòng và căn hộ sang trọng của chúng tôi</p>
+</div>
+
+<div class="container">
+
+    @foreach (var loaiPhong in Model)
+    {
+        if (loaiPhong.PHONGs.Count > 0)
+        {
+            <div class="room-section mb-5">
+                <div class="d-flex align-items-center mb-4 border-bottom pb-2">
+                    <h3 class="text-uppercase fw-bold text-primary m-0">@loaiPhong.TenLP</h3>
+                    <span class="ms-3 badge bg-secondary">Sức chứa: @loaiPhong.SoNguoi Người</span>
+                </div>
+
+                <div class="row">
+                    @foreach (var phong in loaiPhong.PHONGs)
+                    {
+                        string trangThaiClass = phong.TrangThai == "Trống" ? "bg-success" : "bg-danger";
+                        string imgFileName = (phong.MaPhong ?? "").Trim() + ".jpg";
+                        string imgUrl = Url.Content("~/Content/HinhAnh/Rooms/" + imgFileName);
+
+                        <div class="col-md-4 mb-4">
+                            <div class="card h-100 shadow-sm border-0 room-card">
+
+                                <div class="position-relative">
+                                    <a href="@Url.Action("ChiTietPhong", "Home", new { id = phong.MaPhong.Trim() })">
+                                        <img src="@imgUrl" class="card-img-top" alt="Hình ảnh phòng"
+                                             style="height: 200px; object-fit: cover; cursor: pointer;"
+                                             onerror="this.src='https://via.placeholder.com/300x200?text=No+Image';">
+                                    </a>
+                                </div>
+
+                                <div class="card-body">
+                                    <h5 class="card-title fw-bold">Phòng @phong.MaPhong</h5>
+
+                                    <div class="d-flex justify-content-between align-items-center mt-3">
+                                        <div class="price text-primary fw-bold fs-5">
+                                            @string.Format("{0:N0} VNĐ", phong.Gia) <small class="text-muted fs-6">/ đêm</small>
+                                        </div>
+                                    </div>
+
+                                    <p class="card-text text-muted mt-2 small">
+                                        @(string.IsNullOrEmpty(phong.GhiChu) ? "Được trang bị đầy đủ tiện nghi hiện đại." : phong.GhiChu)
+                                    </p>
+                                </div>
+
+                                <div class="card-footer bg-white border-0 pb-3">
+                                    <a href="@Url.Action("DatPhong", "Home", new { maPhong = phong.MaPhong })" class="btn btn-dark w-100 fw-bold">
+                                        Đặt Ngay
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    }
+                </div>
+            </div>
+        }
+    }
+
+    @if (Model.Count() == 0)
+    {
+        <div class="text-center py-5">
+            <i class="fas fa-bed fa-3x text-muted mb-3"></i>
+            <p class="text-muted">Hiện tại không có phòng nào trống.</p>
+        </div>
+    }
+</div>
+
+<style>
+    .room-card {
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+        .room-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.15) !important;
+        }
+</style>

@@ -1,0 +1,34 @@
+﻿@{
+    ViewBag.Title = "Chi tiết tin tức";
+    Layout = "~/Views/Shared/_LayoutPage.cshtml";
+}
+
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-8">
+            <a href="@Url.Action("Blog", "Home")" class="text-muted mb-3 d-block">&larr; Quay lại trang Tin tức</a>
+
+            <span class="badge bg-primary mb-2">Cẩm nang du lịch</span>
+            <h1 class="fw-bold mb-3">Top 10 địa điểm du lịch nhất định phải đến mùa hè này</h1>
+
+            <div class="text-muted mb-4 border-bottom pb-3">
+                <span>Đăng bởi <strong>Admin</strong></span> | <span>Ngày đăng: @DateTime.Now.ToString("dd/MM/yyyy")</span>
+            </div>
+
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800" class="img-fluid rounded mb-4 w-100" alt="Ảnh minh họa bài viết">
+
+            <div class="article-content" style="line-height: 1.8; font-size: 1.1rem; color: #333;">
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+
+                <h3>1. Vịnh Hạ Long</h3>
+                <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+
+                <h3>2. Đảo Phú Quốc</h3>
+                <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam.</p>
+
+                <p><em>(Đây là nội dung mẫu. Sau này bạn có thể lấy nội dung chi tiết từ Database dựa vào ID: @ViewBag.Id)</em></p>
+            </div>
+
+        </div>
+    </div>
+</div>

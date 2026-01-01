@@ -1,0 +1,97 @@
+﻿@model QLKS.Models.NGUOIDUNG
+@{
+    ViewBag.Title = "EditProfile";
+    Layout = "~/Views/Shared/_LayoutPage.cshtml";
+}
+
+<style>
+    .profile-header {
+        background: linear-gradient(to right, #000, #333);
+        height: 150px;
+        position: relative;
+        margin-bottom: 60px;
+        border-radius: 0 0 20px 20px;
+    }
+
+    .avatar-circle {
+        width: 120px;
+        height: 120px;
+        background-color: #fff;
+        border: 4px solid #c5a880;
+        border-radius: 50%;
+        position: absolute;
+        bottom: -50px;
+        left: 50%;
+        transform: translateX(-50%);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 50px;
+        color: #333;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    .form-control:focus {
+        border-color: #c5a880;
+        box-shadow: 0 0 0 0.2rem rgba(197, 168, 128, 0.25);
+    }
+
+    .btn-save {
+        background-color: #000;
+        color: #fff;
+        border: 1px solid #000;
+        padding: 10px 30px;
+        border-radius: 50px;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+        .btn-save:hover {
+            background-color: #c5a880;
+            border-color: #c5a880;
+            color: #000;
+        }
+</style>
+
+<div class="container pb-5">
+    <div class="card border-0 shadow-sm overflow-hidden">
+        <div class="profile-header">
+            <div class="avatar-circle">
+                <i class="fa fa-user"></i>
+            </div>
+        </div>
+
+        <div class="card-body px-4 px-md-5 pt-0">
+            <h3 class="text-center fw-bold mt-2 mb-4">Hồ sơ của bạn</h3>
+
+            @if (ViewBag.ThongBao != null)
+            {
+                <div class="alert alert-success text-center">@ViewBag.ThongBao</div>
+            }
+
+            @using (Html.BeginForm("EditProfile", "Home", FormMethod.Post))
+            {
+                @Html.AntiForgeryToken()
+                @Html.HiddenFor(m => m.MaTK) @Html.HiddenFor(m => m.MaCV) <div class="row g-4 justify-content-center">
+                    <div class="col-md-6">
+                        <label class="form-label text-muted small fw-bold">TÊN ĐĂNG NHẬP</label>
+                        @Html.TextBoxFor(m => m.TenTK, new { @class = "form-control", @required = "required" })
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label text-muted small fw-bold">GMAIL</label>
+                        @Html.TextBoxFor(m => m.Gmail, new { @class = "form-control", @type = "email", required = "required" })
+                    </div>
+
+                    <div class="col-12 text-center mt-4 mb-3">
+                        <button type="submit" class="btn btn-save">
+                            <i class="fa fa-save me-2"></i> LƯU THAY ĐỔI
+                        </button>
+                        <a href="/Home/Index" class="btn btn-outline-secondary rounded-pill ms-2">Quay lại</a>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+</div>
+

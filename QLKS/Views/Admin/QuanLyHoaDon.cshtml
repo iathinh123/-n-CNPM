@@ -1,0 +1,67 @@
+﻿@model IEnumerable<QLKS.Models.HOADON>
+
+@{
+    ViewBag.Title = "Quản lý Hóa đơn";
+    Layout = "~/Views/Shared/_LayoutPageAdmin.cshtml";
+}
+
+<div class="container-fluid">
+    <h2 class="mt-4 mb-4 fw-bold text-secondary">Danh sách Hóa đơn</h2>
+
+    <div class="card shadow mb-4">
+        <div class="card-header py-3 bg-white">
+            <h6 class="m-0 font-weight-bold text-black">Tất cả hóa đơn</h6>
+        </div>
+        <div class="card-body">
+
+
+            <div class="table-responsive">
+                <table class="table table-bordered table-hover" id="dataTable" width="100%" cellspacing="0">
+                    <thead class="table-dark">
+                        <tr>
+                            <th>Mã HD</th>
+                            <th>Ngày lập</th>
+                            <th>Khách hàng</th>
+                            <th>Tổng tiền</th>
+                            <th class="text-center">Trạng thái</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var item in Model)
+                        {
+                            var tenKhach = "Khách vãng lai";
+                            var chiTiet = item.CTHDs.FirstOrDefault();
+                            if (chiTiet != null && chiTiet.DATPHONG != null)
+                            {
+                                tenKhach = chiTiet.DATPHONG.HoTen;
+                            }
+
+                            <tr>
+                                <td class="align-middle">@item.MaHD</td>
+                                <td class="align-middle">@(item.NgayLapHD.HasValue ? item.NgayLapHD.Value.ToString("dd/MM/yyyy HH:mm") : "N/A")</td>
+                                <td class="align-middle fw-bold">@tenKhach</td>
+                                <td class="align-middle text-danger fw-bold">
+                                    @string.Format("{0:N0}", item.TongTien) VND
+                                </td>
+                                <td class="align-middle text-center">
+                                    @if (item.TrangThai == "Đã thanh toán")
+                                    {
+                                        <span class="badge bg-success p-2 rounded-pill shadow-sm">
+                                            <i class="fas fa-check-circle me-1"></i> Đã thanh toán
+                                        </span>
+                                    }
+                                    else
+                                    {
+                                        <span class="badge bg-warning text-dark p-2 rounded-pill border border-dark">
+                                            <i class="fas fa-clock me-1"></i> Chưa thanh toán
+                                        </span>
+                                    }
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>

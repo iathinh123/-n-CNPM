@@ -1,0 +1,125 @@
+﻿@model IEnumerable<QLKS.Models.PHONG>
+
+@{
+    ViewBag.Title = "Danh sách phòng " + ViewBag.TenLoaiPhong;
+    Layout = "~/Views/Shared/_LayoutPage.cshtml";
+}
+
+<style>
+    .room-header {
+        background-image: url('https://images.unsplash.com/photo-1618773928121-c32242e63f39?q=80&w=2070&auto=format&fit=crop');
+        background-size: cover;
+        background-position: center;
+        height: 300px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+    }
+
+    .overlay {
+        background: rgba(0,0,0,0.6);
+        position: absolute;
+        width: 100%;
+        height: 100%;
+    }
+
+    .page-title {
+        position: relative;
+        z-index: 2;
+        color: #fff;
+        font-family: "Times New Roman", serif;
+        font-size: 3rem;
+        text-transform: uppercase;
+        border-bottom: 2px solid #c5a880;
+        padding-bottom: 10px;
+    }
+
+    /* Card phòng */
+    .room-card {
+        border: none;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        transition: 0.3s;
+        overflow: hidden;
+    }
+
+        .room-card:hover {
+            transform: translateY(-5px);
+        }
+
+    .room-price {
+        color: #c5a880;
+        font-weight: bold;
+        font-size: 1.2rem;
+    }
+
+    .status-badge {
+        position: absolute;
+        top: 15px;
+        right: 15px;
+        padding: 5px 15px;
+        border-radius: 20px;
+        font-size: 0.8rem;
+        font-weight: bold;
+        color: white;
+    }
+
+    .status-trong {
+        background-color: #28a745;
+    }
+    /* Màu xanh */
+    .status-ban {
+        background-color: #dc3545;
+    }
+    /* Màu đỏ */
+</style>
+
+<div class="room-header">
+    <div class="overlay"></div>
+    <h2 class="page-title">@ViewBag.TenLoaiPhong</h2>
+</div>
+
+<div class="container py-5">
+    <div class="row">
+        @if (Model.Count() == 0)
+        {
+            <div class="text-center">
+                <h3>Hiện chưa có phòng nào thuộc loại này.</h3>
+                <a href="/Home/Index" class="btn btn-dark mt-3">Quay lại trang chủ</a>
+            </div>
+        }
+        else
+        {
+            foreach (var item in Model)
+            {
+                <div class="col-md-4 mb-4">
+                    <div class="card room-card h-100">
+                        <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800" class="card-img-top" alt="Room Image" style="height: 200px; object-fit: cover;">
+
+                        @if (item.TrangThai == "Trống")
+                        {
+                            <span class="status-badge status-trong">Đang ở</span>
+                        }
+                        else
+                        {
+                            <span class="status-badge status-ban">Đã đặt</span>
+                        }
+
+                        <div class="card-body text-center">
+                            <h5 class="card-title fw-bold">Phòng @item.MaPhong</h5>
+                            <p class="card-text text-muted">@item.GhiChu</p>
+                            <p class="room-price">@string.Format("{0:N0} VNĐ", item.Gia) / Đêm</p>
+
+                            <hr style="width: 50%; margin: 15px auto;">
+
+                            <a href="@Url.Action("ChiTietPhong", "Home", new { id = item.MaPhong.Trim() })"
+                               class="btn btn-dark w-100 rounded-0">
+                                XEM CHI TIẾT
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            }
+        }
+    </div>
+</div>
